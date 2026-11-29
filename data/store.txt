@@ -1,4 +1,4 @@
-# All Tiiny store models, from `tai download` (not on the device) plus `tai models` (on it) (name|type|model id). Updated: 2026-11-28
+# All Tiiny store models, from `tai download` (not on the device) plus `tai models` (on it, including Hugging Face imports) (name|type|model id). Updated: 2026-11-29
 Fun-ASR-MLT-Nano|ASR|FunAudioLLM/Fun-ASR-MLT-Nano
 Fun-ASR-Nano|ASR|FunAudioLLM/Fun-ASR-Nano
 MOSS-Transcribe-Diarize|ASR|OpenMOSS-Team/MOSS-Transcribe-Diarize
@@ -24,6 +24,7 @@ Sage-A1.5-Turbo|Image-Text-to-Text|InternScience/Sage-A1.5-Turbo
 gemma-4-26B-A4B-it|Image-Text-to-Text|google/gemma-4-26B-A4B-it
 gemma-4-26B-A4B-it-Turbo|Image-Text-to-Text|google/gemma-4-26B-A4B-it-Turbo
 gemma-4-31B-it|Image-Text-to-Text|google/gemma-4-31B-it
+KAT-Coder-V2.5-Dev|Image-Text-to-Text|3p4dm4/KAT-Coder-V2.5-Dev
 Hunyuan3D-2.1|Image-to-3D|Tencent/Hunyuan3d-2.1
 TRELLIS.2-4B|Image-to-3D|microsoft/TRELLIS.2-4B
 GLM-OCR|Image-to-Text|zai-org/GLM-OCR

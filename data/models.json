@@ -20,6 +20,12 @@
  "Huihui-Ornith-1.5-35B-A3B-abliterated-Turbo": {
   "desc": "Ornith-1.5 with its refusals removed (abliterated) by huihui-ai. Uncensored: it will answer what the original declines."
  },
+ "KAT-Coder-V2.5-Dev": {
+  "desc": "Kwaipilot's open-weight agentic coding model: a 35B mixture-of-experts (3B active) built on Qwen3.6-35B-A3B with SFT and RL, aiming at top agentic-coding results for its size.",
+  "note": "Imported from Hugging Face, not from the Tiiny store. The device lists it as Image-Text-to-Text, but this release has only the language-model weights, so it is text-only. 3p4dm4's repo is a copy of Kwaipilot/KAT-Coder-V2.5-Dev.",
+  "imported": true,
+  "usage": "tai ask -m KAT-Coder-V2.5-Dev \"write a Python function that returns the n-th Fibonacci number\""
+ },
  "Ornith-1.0-35B": {
   "desc": "Ornith-1.0, a self-improving open model family for agentic coding, post-trained on Gemma 4 and Qwen 3.5."
  },

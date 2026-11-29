@@ -520,6 +520,24 @@
   }
  },
  {
+  "name": "KAT-Coder-V2.5-Dev",
+  "type": "Image-Text-to-Text",
+  "id": "3p4dm4/KAT-Coder-V2.5-Dev",
+  "hf_id": "3p4dm4/KAT-Coder-V2.5-Dev",
+  "via": null,
+  "pipeline": "text-generation",
+  "card": {
+   "license": "apache-2.0",
+   "base_model": [
+    "Qwen/Qwen3.6-35B-A3B"
+   ],
+   "language": [
+    "en",
+    "zh"
+   ]
+  }
+ },
+ {
   "name": "Hunyuan3D-2.1",
   "type": "Image-to-3D",
   "id": "Tencent/Hunyuan3d-2.1",

@@ -5,12 +5,14 @@ What `scripts/build.py` puts on each model card and section, and the limits it a
 **Sections.** `GROUPS` in `build.py` lists every store type in page order with its heading, blurb and `tai` command. A store type missing from `GROUPS` is not rendered: the build prints `warning: <name> has type '<type>', which has no group in GROUPS`. When `tai download` shows a new type, add a `GROUPS` row (and a `USAGE` entry if `tai` can run it).
 
 **One card, top to bottom:**
-1. Name, licence chip (`hf.json` → `card.license`), store id.
+1. Name, an "Imported" chip when `models.json` has `imported: true`, licence chip (`hf.json` → `card.license`), store id.
 2. `desc` and optional `note` from `data/models.json`.
 3. Benchmarks: only the **first four** metrics with both `label` and `value`, plus a "Benchmarks: <host>" link to `source`. More than four in the data file are kept but not shown, so put the most telling ones first.
 4. Samples (see below). A generating model with none gets "No samples on the model card".
 5. "Try" example command, from `data/models.json` `usage` or the type default in `USAGE`.
-6. Links (Hugging Face, or "Original on Hugging Face" when reached through an alias; `link` as "Demo page" or "Hugging Face (MLX)") and the copyable `tai download NAME` button.
+6. Links (Hugging Face, or "Original on Hugging Face" when reached through an alias; `link` as "Demo page" or "Hugging Face (MLX)") and the copyable `tai download NAME` button, or `tai import <hf repo>` for an imported model.
+
+**Imported models.** `tai models --json` also lists models pulled straight from Hugging Face with `tai import`. They have no store name (their `name` is the repo id), so `store.txt` uses the repo's short name, which `tai -m` still resolves as a substring. Mark them `imported: true` in `models.json` and say so in `note`. Searching for "imported" finds them.
 
 **Generating models.** `GENERATORS` (Text-to-Image, Music Generation, Text-to-Speech, Image-to-3D) decides who gets a samples area. The same tuple is duplicated in `scripts/card_digest.py` (which prints media links only for those types); change both together. Text-to-Video is deliberately not in it: the page has no video samples, so video cards show no samples area.
 

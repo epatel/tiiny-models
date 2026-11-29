@@ -21,6 +21,45 @@
     "metrics": [],
     "source": "https://huggingface.co/huihui-ai/Huihui-Ornith-1.5-35B-A3B-abliterated"
   },
+  "KAT-Coder-V2.5-Dev": {
+    "metrics": [
+      {
+        "label": "SWE-bench Verified",
+        "value": "69.40",
+        "note": "Claude Code"
+      },
+      {
+        "label": "SWE-bench Pro",
+        "value": "45.96",
+        "note": "Claude Code"
+      },
+      {
+        "label": "Terminal-Bench 2.1",
+        "value": "41.02",
+        "note": "average of Terminus-2 (32.60) and Claude Code (49.44)"
+      },
+      {
+        "label": "PinchBench",
+        "value": "93.43",
+        "note": "OpenClaw"
+      },
+      {
+        "label": "SWE-bench Multilingual",
+        "value": "63.00",
+        "note": "Claude Code"
+      },
+      {
+        "label": "SciCode",
+        "value": "44.20"
+      },
+      {
+        "label": "KAT-Code-Bench",
+        "value": "46.21",
+        "note": "Claude Code"
+      }
+    ],
+    "source": "https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev"
+  },
   "Ornith-1.0-35B": {
     "metrics": [
       {

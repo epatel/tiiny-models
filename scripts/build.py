@@ -102,9 +102,11 @@ def card(name, typ, sid):
     m = media_html(name)
     if gen and not m:
         m = '<p class="nomedia">No samples on the model card' + (" · see the demo page" if link else "") + ".</p>"
-    q = esc(f"{name} {sid} {info.get('desc', '')}".lower())
+    imported = info.get("imported")  # pulled onto the device with `tai import`, not from the Tiiny store
+    get_cmd = f"tai import {hf_id or sid}" if imported else f"tai download {name}"
+    q = esc(f"{name} {sid} {info.get('desc', '')}{' imported' if imported else ''}".lower())
     return f"""<article class="card{' gen' if gen else ''}" id="{slug(name)}" data-q="{q}">
-  <header><h3>{esc(name)}</h3>{f'<span class="lic">{esc(lic)}</span>' if lic else ''}</header>
+  <header><h3>{esc(name)}</h3><div class="chips">{'<span class="imp" title="Imported from Hugging Face with tai import; not in the Tiiny store">Imported</span>' if imported else ''}{f'<span class="lic">{esc(lic)}</span>' if lic else ''}</div></header>
   <code class="id">{esc(sid)}</code>
   <p>{esc(info.get('desc', ''))}</p>
   {f'<p class="note">{esc(info["note"])}</p>' if info.get("note") else ''}
@@ -112,7 +114,7 @@ def card(name, typ, sid):
   {m}
   {usage_html(name, typ)}
   <footer><div class="links">{' · '.join(links)}</div>
-  <button class="copy" type="button" data-cmd="tai download {esc(name)}" aria-label="Copy the download command for {esc(name)}">tai download {esc(name)}</button></footer>
+  <button class="copy" type="button" data-cmd="{esc(get_cmd)}" aria-label="Copy the {'import' if imported else 'download'} command for {esc(name)}">{esc(get_cmd)}</button></footer>
 </article>"""
 
 
