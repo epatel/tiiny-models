@@ -17,6 +17,9 @@
  "BigBang-v1-Turbo": {
   "desc": "Tiiny's Turbo build of BigBang-v1 (Endless Frontier), a model trained on verifiable frontier tasks in maths, science and code."
  },
+ "DaisyRose-27B-Turbo": {
+  "desc": "Tiiny's Turbo build of DaisyRose-27B, RadixArk's Qwen3.8-27B trained further with reinforcement learning only, on about 1,200 long agent tasks. It keeps the base model's image understanding and 256K context, and lifts Terminal Bench 4.1 from 5.6 to 12.0."
+ },
  "Huihui-Ornith-1.5-35B-A3B-abliterated-Turbo": {
   "desc": "Ornith-1.5 with its refusals removed (abliterated) by huihui-ai. Uncensored: it will answer what the original declines."
  },
@@ -349,6 +352,21 @@
   "link": "https://github.com/microsoft/TRELLIS.2",
   "captions": [
    "TRELLIS.2 examples"
+  ]
+ },
+ "Pixal3D": {
+  "desc": "Tencent ARC and Tsinghua's image-to-3D model (SIGGRAPH 2026): it lifts the picture's pixels straight into 3D, so the textured mesh follows the input closely. This release is built on the TRELLIS.2 backbone.",
+  "link": "https://ldyang694.github.io/projects/pixal3d/",
+  "captions": [
+   "Pixal3D teaser: input pictures on the wall, the 3D models made from them in front"
+  ]
+ },
+ "idol": {
+  "desc": "Speridlabs' image-to-3D model: one picture of an object becomes a 3D Gaussian splat of up to about a million Gaussians, including the sides the picture never showed. It peaks at 7.2 GB of VRAM.",
+  "link": "https://speridlabs.com/research/idol",
+  "captions": [
+   "Input picture (left) and the generated splat (right)",
+   "Input picture (left) and the generated splat (right)"
   ]
  },
  "Qwen3-Embedding-0.6B": {

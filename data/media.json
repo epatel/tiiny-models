@@ -139,6 +139,22 @@
    "https://raw.githubusercontent.com/microsoft/TRELLIS.2/main/assets/teaser.webp"
   ]
  ],
+ "Pixal3D": [
+  [
+   "img",
+   "https://raw.githubusercontent.com/TencentARC/Pixal3D/master/assets/teaser.png"
+  ]
+ ],
+ "idol": [
+  [
+   "img",
+   "https://huggingface.co/speridlabs/idol/resolve/main/assets/gallery/armchair.webp"
+  ],
+  [
+   "img",
+   "https://huggingface.co/speridlabs/idol/resolve/main/assets/gallery/grandma.webp"
+  ]
+ ],
  "HiDream-O1-Image-Dev": [
   [
    "img",

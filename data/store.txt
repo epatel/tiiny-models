@@ -1,4 +1,4 @@
-# All Tiiny store models, from `tai download` (not on the device) plus `tai models` (on it, including Hugging Face imports) (name|type|model id). Updated: 2026-11-29
+# All Tiiny store models, from `tai download` (not on the device) plus `tai models` (on it, including Hugging Face imports) (name|type|model id). Updated: 2026-12-04
 Fun-ASR-MLT-Nano|ASR|FunAudioLLM/Fun-ASR-MLT-Nano
 Fun-ASR-Nano|ASR|FunAudioLLM/Fun-ASR-Nano
 MOSS-Transcribe-Diarize|ASR|OpenMOSS-Team/MOSS-Transcribe-Diarize
@@ -7,6 +7,7 @@ Qwen3-ASR-1.7B|ASR|Qwen/Qwen3-ASR-1.7B
 Whisper-large-v3-turbo|ASR|openai/Whisper-large-v3-turbo
 Arete-27B-Turbo|Image-Text-to-Text|NousResearch/Arete-27B-Turbo
 BigBang-v1-Turbo|Image-Text-to-Text|endless-frontier/BigBang-v1-Turbo
+DaisyRose-27B-Turbo|Image-Text-to-Text|RadixArk/DaisyRose-27B-Turbo
 Huihui-Ornith-1.5-35B-A3B-abliterated-Turbo|Image-Text-to-Text|huihui-ai/Huihui-Ornith-1.5-35B-A3B-abliterated-Turbo
 Ornith-1.0-35B|Image-Text-to-Text|deepreinforce-ai/Ornith-1.0-35B
 Ornith-1.5-35B-A3B-Turbo|Image-Text-to-Text|ornith-ai/Ornith-1.5-35B-A3B-Turbo
@@ -27,6 +28,8 @@ gemma-4-31B-it|Image-Text-to-Text|google/gemma-4-31B-it
 KAT-Coder-V2.5-Dev|Image-Text-to-Text|3p4dm4/KAT-Coder-V2.5-Dev
 Hunyuan3D-2.1|Image-to-3D|Tencent/Hunyuan3d-2.1
 TRELLIS.2-4B|Image-to-3D|microsoft/TRELLIS.2-4B
+Pixal3D|Image-to-3D|TencentARC/Pixal3D
+idol|Image-to-3D|speridlabs/idol
 GLM-OCR|Image-to-Text|zai-org/GLM-OCR
 MiniCPM-OCR-1.0|Image-to-Text|openbmb/MiniCPM-OCR-1.0
 PP-OCRv6-Medium|Image-to-Text|PaddlePaddle/PP-OCRv6-Medium

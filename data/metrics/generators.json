@@ -281,6 +281,55 @@
   "metrics": [],
   "source": "https://huggingface.co/microsoft/TRELLIS.2-4B"
  },
+ "Pixal3D": {
+  "metrics": [],
+  "source": "https://huggingface.co/TencentARC/Pixal3D"
+ },
+ "idol": {
+  "metrics": [
+   {
+    "label": "DINOv2",
+    "value": "0.781",
+    "note": "7 new views, higher is better"
+   },
+   {
+    "label": "CLIP",
+    "value": "0.885",
+    "note": "7 new views, higher is better"
+   },
+   {
+    "label": "LPIPS",
+    "value": "0.213",
+    "note": "input view, lower is better"
+   },
+   {
+    "label": "SSIM",
+    "value": "0.726",
+    "note": "input view, higher is better"
+   },
+   {
+    "label": "IoU",
+    "value": "0.862",
+    "note": "input view"
+   },
+   {
+    "label": "PSNR",
+    "value": "12.25",
+    "note": "input view"
+   },
+   {
+    "label": "Sharpness distance",
+    "value": "0.81",
+    "note": "lower is better"
+   },
+   {
+    "label": "Request time",
+    "value": "6.8 s",
+    "note": "1 × H100, 50 steps, 262,144 Gaussians"
+   }
+  ],
+  "source": "https://huggingface.co/speridlabs/idol"
+ },
  "Kokoro-82M": {
   "metrics": [],
   "source": "https://huggingface.co/hexgrad/Kokoro-82M"

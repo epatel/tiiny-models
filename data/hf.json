@@ -285,6 +285,21 @@
   }
  },
  {
+  "name": "DaisyRose-27B-Turbo",
+  "type": "Image-Text-to-Text",
+  "id": "RadixArk/DaisyRose-27B-Turbo",
+  "hf_id": "RadixArk/DaisyRose-27B",
+  "via": "RadixArk/DaisyRose-27B",
+  "pipeline": "image-text-to-text",
+  "card": {
+   "license": "apache-2.0",
+   "base_model": [
+    "Qwen/Qwen3.8-27B"
+   ],
+   "language": null
+  }
+ },
+ {
   "name": "Huihui-Ornith-1.5-35B-A3B-abliterated-Turbo",
   "type": "Image-Text-to-Text",
   "id": "huihui-ai/Huihui-Ornith-1.5-35B-A3B-abliterated-Turbo",
@@ -566,6 +581,32 @@
    "language": [
     "en"
    ]
+  }
+ },
+ {
+  "name": "Pixal3D",
+  "type": "Image-to-3D",
+  "id": "TencentARC/Pixal3D",
+  "hf_id": "TencentARC/Pixal3D",
+  "via": null,
+  "pipeline": "image-to-3d",
+  "card": {
+   "license": "mit",
+   "base_model": null,
+   "language": null
+  }
+ },
+ {
+  "name": "idol",
+  "type": "Image-to-3D",
+  "id": "speridlabs/idol",
+  "hf_id": "speridlabs/idol",
+  "via": null,
+  "pipeline": "image-to-3d",
+  "card": {
+   "license": "apache-2.0",
+   "base_model": null,
+   "language": null
   }
  },
  {
