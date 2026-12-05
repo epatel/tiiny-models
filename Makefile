@@ -18,6 +18,8 @@ build:  ## Build index.html
 serve: build  ## Build and preview at http://localhost:8000
 	python3 -m http.server 8000
 
-check:  ## Every store model has a description, aliases and metrics files are valid JSON
+check:  ## Every store model has a description, aliases and metrics files are valid JSON, ast tools ok, agent docs valid
 	@python3 -c 'import json,glob; [json.load(open(f)) for f in glob.glob("data/*.json")+glob.glob("data/metrics/*.json")]; print("json ok")'
 	@python3 scripts/build.py | grep -v '^index.html' || true
+	@if command -v ast >/dev/null; then ast --offline status >/dev/null && echo "ast ok" || { ast --offline status; exit 1; }; else echo "ast not installed, skipped"; fi
+	@python3 -I .claude/scripts/check-agent-docs.py .
