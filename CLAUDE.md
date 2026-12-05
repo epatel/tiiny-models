@@ -34,3 +34,7 @@ When you commit a change that adds non-obvious logic, settles an architectural c
 or makes a card above wrong, update or add the card in that commit and keep this index
 in sync. Proposed diffs and answers need no card edits. Cards stay self-contained: no
 card links to another.
+
+Cards that `ast` installs (agent tooling) are listed in CARDS.md:
+
+@CARDS.md

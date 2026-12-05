@@ -1,0 +1,7 @@
+# ast (AI setup tool) config. Commit this file and ast.lock with the project.
+# Declined ai.memention.net patterns: known-stack, feature-first, feature-first-advanced, two-tier, project-plan, standing-defaults, hooks-over-prose, code-health, skill:double-check
+version = 1
+
+[org]
+repo = "epatel/ast-repo"
+set = "default"

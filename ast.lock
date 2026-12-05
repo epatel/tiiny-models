@@ -1,0 +1,61 @@
+{
+  "org": {
+    "commit": "7b0eec612ebc2fa6e88b760a4c137e349beab466",
+    "label": "HEAD",
+    "ref": null,
+    "repo": "epatel/ast-repo",
+    "set": "default"
+  },
+  "sources": {
+    "agent-skills": {
+      "commit": "a9c4ae7e568951e04005ea3e4cf0e50953d7494a",
+      "label": "v2026.12.05",
+      "ref": "latest-tag",
+      "repo": "epatel/agent-skills"
+    },
+    "org": {
+      "commit": "7b0eec612ebc2fa6e88b760a4c137e349beab466",
+      "label": "HEAD",
+      "ref": null,
+      "repo": "."
+    },
+    "project-setup": {
+      "commit": "fdfe28fed8bd8a1fd478dd32bf4d2c407346eaba",
+      "label": "v1.1.1",
+      "ref": "latest-tag",
+      "repo": "epatel/project-setup"
+    }
+  },
+  "tools": {
+    "agent-skills:skill/review-agentic-setup": {
+      "commit": "a9c4ae7e568951e04005ea3e4cf0e50953d7494a",
+      "dest": ".claude/skills/review-agentic-setup",
+      "hash": "sha256:97cf4bf28c78c7bf498b2887b2b3a444e0fee69d43c1555b319325a964779fa3",
+      "path": "review-agentic-setup",
+      "tree": "2c9c2df21713be6d2bf482ee0c0d6bbea268a3c9"
+    },
+    "org:card/agent-setup": {
+      "commit": "7b0eec612ebc2fa6e88b760a4c137e349beab466",
+      "dest": "cards/agent-setup.md",
+      "hash": "sha256:640e46becbde79c45c74535ddec6a6fa5ac7734cabef2ab855cd111f47a341a7",
+      "path": "cards/agent-setup.md",
+      "tree": "f4d493f30f5fd842b396776e9c0cea98f60b2c43",
+      "trigger": "adding, changing or updating a skill, command, script or card"
+    },
+    "org:command/check-agent-docs": {
+      "commit": "7b0eec612ebc2fa6e88b760a4c137e349beab466",
+      "dest": ".claude/commands/check-agent-docs.md",
+      "hash": "sha256:582f50d6d01cf8ea44b13b091fd05723bdae47139681a10c9bc82f1146a1bedb",
+      "path": "commands/check-agent-docs.md",
+      "tree": "99c4fc63b56fed7da4c3bfe6902df4ef03882d8a"
+    },
+    "org:script/check-agent-docs.py": {
+      "commit": "7b0eec612ebc2fa6e88b760a4c137e349beab466",
+      "dest": ".claude/scripts/check-agent-docs.py",
+      "hash": "sha256:52d0de15b7a85efd636552d6b4b610dc3bdcc7cc036156a4e0c2c31a80126f4d",
+      "path": "scripts/check-agent-docs.py",
+      "tree": "1da83c53a1bb8dbde4cd82b3f33062f3efa3907f"
+    }
+  },
+  "version": 1
+}
