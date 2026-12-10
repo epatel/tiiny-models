@@ -102,6 +102,11 @@
   "source": "https://huggingface.co/fal/flux-2-klein-4B-zoom-lora",
   "note": "LoRA adapter; no benchmarks of its own."
  },
+ "flux-3-image-klein": {
+  "metrics": [],
+  "source": "https://bfl.ai/blog/flux-3-image-klein",
+  "note": "The launch post gives only relative Elo gains over FLUX.2 [klein] 9B (+91 text-to-image, +70 editing), no absolute scores; not on LMArena yet (checked 2026-12-10)."
+ },
  "Krea-2-Turbo": {
   "metrics": [
    {

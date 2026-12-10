@@ -81,6 +81,12 @@
    "https://huggingface.co/fal/flux-2-klein-4B-zoom-lora/resolve/main/examples/example1_output.jpg"
   ]
  ],
+ "flux-3-image-klein": [
+  [
+   "img",
+   "https://cdn.sanity.io/images/2gpum2i6/production/eada5ee663c5523ab6d43c858baaf037867d324e-2000x1344.webp"
+  ]
+ ],
  "Krea-2-Turbo": [
   [
    "img",

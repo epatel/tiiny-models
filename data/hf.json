@@ -1463,6 +1463,21 @@
   }
  },
  {
+  "name": "flux-3-image-klein",
+  "type": "Text-to-Image",
+  "id": "black-forest-labs/flux-3-image-klein",
+  "hf_id": "black-forest-labs/flux-3-image-klein",
+  "via": null,
+  "pipeline": "image-to-image",
+  "card": {
+   "license": "other",
+   "base_model": null,
+   "language": [
+    "en"
+   ]
+  }
+ },
+ {
   "name": "HiDream-O1-Image-Dev",
   "type": "Text-to-Image",
   "id": "HiDream-ai/HiDream-O1-Image-Dev",

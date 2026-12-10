@@ -243,6 +243,15 @@
   ],
   "usage": "tai image -m FLUX.2-klein-4B-Zoom -i red-box.png \"zoom into the red box\" -o zoom.png --open"
  },
+ "flux-3-image-klein": {
+  "desc": "Black Forest Labs' small FLUX 3 Image: a 5.6B open-weights model for text-to-image, image editing and multi-reference generation, with native 4K output and bounding-box placement.",
+  "note": "Gated on Hugging Face (request access there); description and sample from Black Forest Labs' launch post.",
+  "link": "https://bfl.ai/blog/flux-3-image-klein",
+  "captions": [
+   "Collage of FLUX 3 Image Klein outputs, from Black Forest Labs' launch post"
+  ],
+  "usage": "tai image -m flux-3-image-klein \"a red fox in a snowy forest at golden hour\" -o fox.png --open"
+ },
  "Krea-2-Turbo": {
   "desc": "Krea 2 made several times faster: images in about 2 seconds, keeping style references, moodboards and LoRAs.",
   "note": "Gated on Hugging Face (request access there); description and sample from Krea's blog.",

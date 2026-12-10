@@ -1,4 +1,4 @@
-# All Tiiny store models, from `tai download` (not on the device) plus `tai models` (on it, including Hugging Face imports) (name|type|model id). Updated: 2026-12-08
+# All Tiiny store models, from `tai download` (not on the device) plus `tai models` (on it, including Hugging Face imports) (name|type|model id). Updated: 2026-12-10
 Fun-ASR-MLT-Nano|ASR|FunAudioLLM/Fun-ASR-MLT-Nano
 Fun-ASR-Nano|ASR|FunAudioLLM/Fun-ASR-Nano
 MOSS-Transcribe-Diarize|ASR|OpenMOSS-Team/MOSS-Transcribe-Diarize
@@ -84,6 +84,7 @@ FLUX.2-klein-4B-Background-Remove|Text-to-Image|fal/FLUX.2-klein-4B-Background-R
 FLUX.2-klein-4B-Object-Remove|Text-to-Image|fal/FLUX.2-klein-4B-Object-Remove
 FLUX.2-klein-4B-Outpaint|Text-to-Image|fal/FLUX.2-klein-4B-Outpaint
 FLUX.2-klein-4B-Zoom|Text-to-Image|fal/FLUX.2-klein-4B-Zoom
+flux-3-image-klein|Text-to-Image|black-forest-labs/flux-3-image-klein
 HiDream-O1-Image-Dev|Text-to-Image|HiDream-ai/HiDream-O1-Image-Dev
 Krea-2-Turbo|Text-to-Image|krea/Krea-2-Turbo
 MOSS-Image-Base|Text-to-Image|OpenMOSS-Team/MOSS-Image-Base
