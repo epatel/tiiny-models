@@ -431,5 +431,23 @@
  "MiniMax-H3-Turbo": {
   "desc": "LightX2V's 8-step distilled MiniMax-H3: short video clips with sound from a prompt or a start image.",
   "link": "https://github.com/ModelTC/Minimax-H3-Turbo"
+ },
+ "Qwen4-35B-A3B": {
+  "desc": "The first open Qwen4 model: a 35B mixture-of-experts (3B active) with vision, on a hybrid linear/sparse attention design with a native 1M-token context, aimed at long-horizon agentic work."
+ },
+ "Qwen4-35B-A3B-Uncensored": {
+  "desc": "An uncensored variant of Qwen4-35B-A3B, from orcarouter.",
+  "note": "No public Hugging Face page found (orcarouter/Qwen4-35B-A3B-Uncensored is missing or private); described from its name."
+ },
+ "Inkling-2-Mini": {
+  "desc": "Thinking Machines' general-purpose multimodal model: text and images in, text out, a 26.4B mixture-of-experts (5.4B active) for agents, tool use, coding assistants and chat."
+ },
+ "LTX-2.5-distilled": {
+  "desc": "Lightricks' 22B open-weights audio-video model in its distilled 8-step form: synchronized video and sound from text, image or video, with multi-shot scenes in one pass.",
+  "note": "Gated on Hugging Face (request access there); the store runs the distilled checkpoint from this repo."
+ },
+ "Pika-H3-Flex-Turbo": {
+  "desc": "Pika H3 Flex fused with few-step distills of MiniMax-H3 into one LoRA: video with synchronized audio in 2, 4 or 8 steps.",
+  "note": "A LoRA for MiniMax-H3; linked to Pika-Labs/Pika-H3-Flex-Turbo-LoRA."
  }
 }

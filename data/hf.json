@@ -553,6 +553,41 @@
   }
  },
  {
+  "name": "Qwen4-35B-A3B",
+  "type": "Image-Text-to-Text",
+  "id": "Qwen/Qwen4-35B-A3B",
+  "hf_id": "Qwen/Qwen4-35B-A3B",
+  "via": null,
+  "pipeline": "image-text-to-text",
+  "card": {
+   "license": "apache-2.0",
+   "base_model": null,
+   "language": null
+  }
+ },
+ {
+  "name": "Qwen4-35B-A3B-Uncensored",
+  "type": "Image-Text-to-Text",
+  "id": "orcarouter/Qwen4-35B-A3B-Uncensored",
+  "hf_id": null,
+  "via": null,
+  "pipeline": null,
+  "card": {}
+ },
+ {
+  "name": "Inkling-2-Mini",
+  "type": "Image-Text-to-Text",
+  "id": "thinkingmachines/Inkling-2-Mini",
+  "hf_id": "thinkingmachines/Inkling-2-Mini",
+  "via": null,
+  "pipeline": "image-text-to-text",
+  "card": {
+   "license": "apache-2.0",
+   "base_model": null,
+   "language": null
+  }
+ },
+ {
   "name": "Hunyuan3D-2.1",
   "type": "Image-to-3D",
   "id": "Tencent/Hunyuan3d-2.1",
@@ -2582,6 +2617,48 @@
   "card": {
    "license": "other",
    "base_model": "MiniMaxAI/MiniMax-H3",
+   "language": null
+  }
+ },
+ {
+  "name": "LTX-2.5-distilled",
+  "type": "Text-to-Video",
+  "id": "Lightricks/LTX-2.5-distilled",
+  "hf_id": "Lightricks/LTX-2.5",
+  "via": "Lightricks/LTX-2.5",
+  "pipeline": "image-to-video",
+  "card": {
+   "license": "other",
+   "base_model": null,
+   "language": [
+    "en",
+    "de",
+    "es",
+    "fr",
+    "ja",
+    "ko",
+    "zh",
+    "it",
+    "pt"
+   ]
+  }
+ },
+ {
+  "name": "Pika-H3-Flex-Turbo",
+  "type": "Text-to-Video",
+  "id": "Pika-Labs/Pika-H3-Flex-Turbo",
+  "hf_id": "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+  "via": "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+  "pipeline": "image-to-video",
+  "card": {
+   "license": "other",
+   "base_model": [
+    "Pika-Labs/Pika-H3-Flex",
+    "lightx2v/Minimax-h3-Turbo",
+    "MiniMaxAI/MiniMax-H3",
+    "WarmBloodAban/Minimax-h3_Singularity",
+    "Iwannapose/minimax_h3_pdmd_2nfe_comfyui"
+   ],
    "language": null
   }
  }

@@ -28,5 +28,8 @@
  "nvidia/Nemotron-3-Nano-30B-A3B": "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
  "Qwen/Qwen3.6-35B-A3B-Turbo": "Qwen/Qwen3.6-35B-A3B",
  "trohrbaugh/Qwen3.8-27B-heretic-ara-Turbo": "trohrbaugh/Qwen3.8-27B-heretic-ara",
- "RadixArk/DaisyRose-27B-Turbo": "RadixArk/DaisyRose-27B"
+ "RadixArk/DaisyRose-27B-Turbo": "RadixArk/DaisyRose-27B",
+ "Lightricks/LTX-2.5-distilled": "Lightricks/LTX-2.5",
+ "Pika-Labs/Pika-H3-Flex-Turbo": "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+ "orcarouter/Qwen4-35B-A3B-Uncensored": null
 }

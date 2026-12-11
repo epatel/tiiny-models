@@ -1,863 +1,962 @@
 {
-  "BigBang-v1-Turbo": {
-    "metrics": [
-      {
-        "label": "SWE-bench Pro",
-        "value": "54.2"
-      },
-      {
-        "label": "BrowseComp",
-        "value": "76.5"
-      },
-      {
-        "label": "Humanity's Last Exam",
-        "value": "50.3",
-        "note": "tool use not stated; likely with tools"
-      }
-    ],
-    "source": "https://huggingface.co/endless-frontier/BigBang-v1"
-  },
-  "DaisyRose-27B-Turbo": {
-    "metrics": [
-      {
-        "label": "Terminal Bench 4.1",
-        "value": "12.0",
-        "note": "mini-swe-agent harness; base model 5.6"
-      },
-      {
-        "label": "SWE-bench Pro v2",
-        "value": "94.7",
-        "note": "mini-swe-agent harness"
-      },
-      {
-        "label": "GPQA Diamond",
-        "value": "90.7"
-      },
-      {
-        "label": "HLE (no tools)",
-        "value": "34.3",
-        "note": "text only"
-      },
-      {
-        "label": "Terminal Bench 2.1 (Terminus)",
-        "value": "75.5"
-      },
-      {
-        "label": "DeepSWE v1.1",
-        "value": "46.2",
-        "note": "mini-swe-agent harness"
-      },
-      {
-        "label": "IFBench",
-        "value": "82.4"
-      }
-    ],
-    "source": "https://huggingface.co/RadixArk/DaisyRose-27B"
-  },
-  "Huihui-Ornith-1.5-35B-A3B-abliterated-Turbo": {
-    "metrics": [],
-    "source": "https://huggingface.co/huihui-ai/Huihui-Ornith-1.5-35B-A3B-abliterated"
-  },
-  "KAT-Coder-V2.5-Dev": {
-    "metrics": [
-      {
-        "label": "SWE-bench Verified",
-        "value": "69.40",
-        "note": "Claude Code"
-      },
-      {
-        "label": "SWE-bench Pro",
-        "value": "45.96",
-        "note": "Claude Code"
-      },
-      {
-        "label": "Terminal-Bench 2.1",
-        "value": "41.02",
-        "note": "average of Terminus-2 (32.60) and Claude Code (49.44)"
-      },
-      {
-        "label": "PinchBench",
-        "value": "93.43",
-        "note": "OpenClaw"
-      },
-      {
-        "label": "SWE-bench Multilingual",
-        "value": "63.00",
-        "note": "Claude Code"
-      },
-      {
-        "label": "SciCode",
-        "value": "44.20"
-      },
-      {
-        "label": "KAT-Code-Bench",
-        "value": "46.21",
-        "note": "Claude Code"
-      }
-    ],
-    "source": "https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev"
-  },
-  "Ornith-1.0-35B": {
-    "metrics": [
-      {
-        "label": "SWE-bench Verified",
-        "value": "75.6",
-        "note": "OpenHands"
-      },
-      {
-        "label": "Terminal-Bench 2.1",
-        "value": "64.2",
-        "note": "Terminus-2"
-      },
-      {
-        "label": "SWE-bench Pro",
-        "value": "50.4"
-      }
-    ],
-    "source": "https://huggingface.co/ornith-ai/Ornith-1.0-35B"
-  },
-  "Ornith-1.5-35B-A3B-Turbo": {
-    "metrics": [
-      {
-        "label": "SWE-bench Verified",
-        "value": "79",
-        "note": "OpenHands"
-      },
-      {
-        "label": "Terminal-Bench 2.1",
-        "value": "67.8",
-        "note": "Terminus-2"
-      },
-      {
-        "label": "GPQA Diamond",
-        "value": "89.2"
-      },
-      {
-        "label": "HLE (no tools)",
-        "value": "25.6"
-      }
-    ],
-    "source": "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B"
-  },
-  "Qwen-Image-2.1-PE-I2I": {
-    "metrics": [],
-    "source": "https://huggingface.co/Qwen/Qwen-Image-2.1-PE-I2I"
-  },
-  "Qwen-Image-2.1-PE-T2I": {
-    "metrics": [],
-    "source": "https://huggingface.co/Qwen/Qwen-Image-2.1-PE-T2I"
-  },
-  "Qwen3.5-35B-A3B": {
-    "metrics": [
-      {
-        "label": "MMLU-Pro",
-        "value": "85.3"
-      },
-      {
-        "label": "GPQA Diamond",
-        "value": "84.2"
-      },
-      {
-        "label": "SWE-bench Verified",
-        "value": "69.2"
-      },
-      {
-        "label": "MMMU",
-        "value": "81.4"
-      },
-      {
-        "label": "MMLU-Redux",
-        "value": "93.3"
-      },
-      {
-        "label": "SuperGPQA",
-        "value": "63.4"
-      },
-      {
-        "label": "HLE w/ CoT",
-        "value": "22.4"
-      }
-    ],
-    "source": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B"
-  },
-  "Qwen3.5-9B": {
-    "metrics": [
-      {
-        "label": "MMLU-Pro",
-        "value": "82.5"
-      },
-      {
-        "label": "GPQA Diamond",
-        "value": "81.7"
-      },
-      {
-        "label": "IFEval",
-        "value": "91.5"
-      },
-      {
-        "label": "MMMU",
-        "value": "78.4"
-      },
-      {
-        "label": "MMLU-Redux",
-        "value": "91.1"
-      },
-      {
-        "label": "SuperGPQA",
-        "value": "58.2"
-      }
-    ],
-    "source": "https://huggingface.co/Qwen/Qwen3.5-9B"
-  },
-  "Qwen3.5-9B-Turbo": {
-    "metrics": [
-      {
-        "label": "MMLU-Pro",
-        "value": "82.5"
-      },
-      {
-        "label": "GPQA Diamond",
-        "value": "81.7"
-      },
-      {
-        "label": "IFEval",
-        "value": "91.5"
-      },
-      {
-        "label": "MMMU",
-        "value": "78.4"
-      },
-      {
-        "label": "MMLU-Redux",
-        "value": "91.1"
-      },
-      {
-        "label": "SuperGPQA",
-        "value": "58.2"
-      }
-    ],
-    "source": "https://huggingface.co/Qwen/Qwen3.5-9B"
-  },
-  "Qwen3.6-27B": {
-    "metrics": [
-      {
-        "label": "SWE-bench Verified",
-        "value": "77.2"
-      },
-      {
-        "label": "Terminal-Bench 2.0",
-        "value": "59.3"
-      },
-      {
-        "label": "GPQA Diamond",
-        "value": "87.8"
-      },
-      {
-        "label": "MMMU",
-        "value": "82.9"
-      },
-      {
-        "label": "MMLU-Pro",
-        "value": "86.2"
-      },
-      {
-        "label": "MMLU-Redux",
-        "value": "93.5"
-      },
-      {
-        "label": "SuperGPQA",
-        "value": "66.0"
-      },
-      {
-        "label": "HLE",
-        "value": "24.0"
-      }
-    ],
-    "source": "https://huggingface.co/Qwen/Qwen3.6-27B"
-  },
-  "Qwen3.6-27B-Turbo": {
-    "metrics": [
-      {
-        "label": "SWE-bench Verified",
-        "value": "77.2"
-      },
-      {
-        "label": "Terminal-Bench 2.0",
-        "value": "59.3"
-      },
-      {
-        "label": "GPQA Diamond",
-        "value": "87.8"
-      },
-      {
-        "label": "MMMU",
-        "value": "82.9"
-      },
-      {
-        "label": "MMLU-Pro",
-        "value": "86.2"
-      },
-      {
-        "label": "MMLU-Redux",
-        "value": "93.5"
-      },
-      {
-        "label": "SuperGPQA",
-        "value": "66.0"
-      },
-      {
-        "label": "HLE",
-        "value": "24.0"
-      }
-    ],
-    "source": "https://huggingface.co/Qwen/Qwen3.6-27B"
-  },
-  "Sage-A1.5-Turbo": {
-    "metrics": [
-      {
-        "label": "SWE-bench Pro",
-        "value": "61.2"
-      },
-      {
-        "label": "BrowseComp",
-        "value": "81.7",
-        "note": "without agentic orchestration"
-      },
-      {
-        "label": "HLE w/ tools",
-        "value": "55.1"
-      },
-      {
-        "label": "IFBench",
-        "value": "81.6"
-      }
-    ],
-    "source": "https://huggingface.co/InternScience/Sage-A1.5"
-  },
-  "gemma-4-26B-A4B-it": {
-    "metrics": [
-      {
-        "label": "MMLU Pro",
-        "value": "82.6%"
-      },
-      {
-        "label": "GPQA Diamond",
-        "value": "82.3%"
-      },
-      {
-        "label": "LiveCodeBench v6",
-        "value": "77.1%"
-      },
-      {
-        "label": "MMMU Pro",
-        "value": "73.8%"
-      },
-      {
-        "label": "HLE no tools",
-        "value": "8.7%"
-      }
-    ],
-    "source": "https://huggingface.co/google/gemma-4-26B-A4B-it"
-  },
-  "gemma-4-31B-it": {
-    "metrics": [
-      {
-        "label": "MMLU Pro",
-        "value": "85.2%"
-      },
-      {
-        "label": "GPQA Diamond",
-        "value": "84.3%"
-      },
-      {
-        "label": "LiveCodeBench v6",
-        "value": "80.0%"
-      },
-      {
-        "label": "MMMU Pro",
-        "value": "76.9%"
-      },
-      {
-        "label": "HLE no tools",
-        "value": "19.5%"
-      }
-    ],
-    "source": "https://huggingface.co/google/gemma-4-31B-it"
-  },
-  "GLM-4.7-Flash": {
-    "metrics": [
-      {
-        "label": "AIME 25",
-        "value": "91.6"
-      },
-      {
-        "label": "GPQA",
-        "value": "75.2"
-      },
-      {
-        "label": "SWE-bench Verified",
-        "value": "59.2"
-      },
-      {
-        "label": "τ²-Bench",
-        "value": "79.5"
-      },
-      {
-        "label": "HLE",
-        "value": "14.4"
-      }
-    ],
-    "source": "https://huggingface.co/zai-org/GLM-4.7-Flash"
-  },
-  "Qwen3-30B-A3B-Instruct": {
-    "metrics": [
-      {
-        "label": "MMLU-Pro",
-        "value": "78.4"
-      },
-      {
-        "label": "GPQA",
-        "value": "70.4"
-      },
-      {
-        "label": "AIME25",
-        "value": "61.3"
-      },
-      {
-        "label": "LiveCodeBench v6",
-        "value": "43.2"
-      },
-      {
-        "label": "MMLU-Redux",
-        "value": "89.3"
-      },
-      {
-        "label": "SuperGPQA",
-        "value": "53.4"
-      }
-    ],
-    "source": "https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507"
-  },
-  "Qwen3-30B-A3B-Thinking": {
-    "metrics": [
-      {
-        "label": "MMLU-Pro",
-        "value": "80.9"
-      },
-      {
-        "label": "GPQA",
-        "value": "73.4"
-      },
-      {
-        "label": "AIME25",
-        "value": "85.0"
-      },
-      {
-        "label": "LiveCodeBench v6",
-        "value": "66.0"
-      },
-      {
-        "label": "MMLU-Redux",
-        "value": "91.4"
-      },
-      {
-        "label": "SuperGPQA",
-        "value": "56.8"
-      }
-    ],
-    "source": "https://huggingface.co/Qwen/Qwen3-30B-A3B-Thinking-2507"
-  },
-  "Qwen3-4B-Instruct-2507": {
-    "metrics": [
-      {
-        "label": "MMLU-Pro",
-        "value": "69.6"
-      },
-      {
-        "label": "GPQA",
-        "value": "62.0"
-      },
-      {
-        "label": "AIME25",
-        "value": "47.4"
-      },
-      {
-        "label": "IFEval",
-        "value": "83.4"
-      },
-      {
-        "label": "MMLU-Redux",
-        "value": "84.2"
-      },
-      {
-        "label": "SuperGPQA",
-        "value": "42.8"
-      }
-    ],
-    "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507"
-  },
-  "Qwen3-8B": {
-    "metrics": [
-      {
-        "label": "MMLU-Redux",
-        "value": "87.5",
-        "note": "thinking"
-      },
-      {
-        "label": "GPQA Diamond",
-        "value": "62.0",
-        "note": "thinking"
-      },
-      {
-        "label": "AIME'25",
-        "value": "67.3",
-        "note": "thinking"
-      },
-      {
-        "label": "LiveCodeBench v5",
-        "value": "57.5",
-        "note": "thinking"
-      }
-    ],
-    "source": "https://arxiv.org/abs/2505.09388"
-  },
-  "Qwen3-Coder-30B": {
-    "metrics": [
-      {
-        "label": "SWE-bench Verified",
-        "value": "51.6",
-        "note": "OpenHands, 500 turns"
-      },
-      {
-        "label": "Terminal-Bench",
-        "value": "31.3"
-      },
-      {
-        "label": "Aider-Polyglot",
-        "value": "33.3"
-      },
-      {
-        "label": "BFCL-v3",
-        "value": "62.2"
-      }
-    ],
-    "source": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct"
-  },
-  "Qwen3-Coder-30B-A3B-Instruct-Turbo": {
-    "metrics": [
-      {
-        "label": "SWE-bench Verified",
-        "value": "51.6",
-        "note": "OpenHands, 500 turns"
-      },
-      {
-        "label": "Terminal-Bench",
-        "value": "31.3"
-      },
-      {
-        "label": "Aider-Polyglot",
-        "value": "33.3"
-      },
-      {
-        "label": "BFCL-v3",
-        "value": "62.2"
-      }
-    ],
-    "source": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct"
-  },
-  "gpt-oss-20b": {
-    "metrics": [
-      {
-        "label": "MMLU",
-        "value": "85.3",
-        "note": "high reasoning"
-      },
-      {
-        "label": "GPQA Diamond",
-        "value": "71.5",
-        "note": "high, no tools"
-      },
-      {
-        "label": "AIME 2025",
-        "value": "91.7",
-        "note": "high, no tools"
-      },
-      {
-        "label": "SWE-bench Verified",
-        "value": "60.7",
-        "note": "high"
-      },
-      {
-        "label": "HLE (no tools)",
-        "value": "10.9",
-        "note": "high"
-      }
-    ],
-    "source": "https://arxiv.org/abs/2508.10925"
-  },
-  "Arete-27B-Turbo": {
-    "metrics": [
-      {
-        "label": "Propaganda Eval fact mean (0–5)",
-        "value": "2.98 ± 0.03",
-        "note": "thinking off; Qwen3.8-27B: 2.32"
-      },
-      {
-        "label": "Propaganda Eval, any propaganda",
-        "value": "0.9%",
-        "note": "lower is better; Qwen3.8-27B: 22%"
-      },
-      {
-        "label": "Terminal-Bench-2.1",
-        "value": "70%",
-        "note": "Nous-run; Qwen3.8-27B: 67%"
-      },
-      {
-        "label": "Hermes Bench",
-        "value": "65.60%",
-        "note": "Nous internal; Qwen3.8-27B: 65.77%"
-      }
-    ],
-    "source": "https://huggingface.co/NousResearch/Arete-27B"
-  },
-  "gemma-4-26B-A4B-it-Turbo": {
-    "metrics": [
-      {
-        "label": "MMLU Pro",
-        "value": "82.6%"
-      },
-      {
-        "label": "GPQA Diamond",
-        "value": "82.3%"
-      },
-      {
-        "label": "LiveCodeBench v6",
-        "value": "77.1%"
-      },
-      {
-        "label": "MMMU Pro",
-        "value": "73.8%"
-      },
-      {
-        "label": "HLE no tools",
-        "value": "8.7%"
-      }
-    ],
-    "source": "https://huggingface.co/google/gemma-4-26B-A4B-it"
-  },
-  "Nemotron-3-Nano-30B-A3B": {
-    "metrics": [
-      {
-        "label": "MMLU-Pro",
-        "value": "78.3"
-      },
-      {
-        "label": "AIME25 (no tools)",
-        "value": "89.1"
-      },
-      {
-        "label": "GPQA (no tools)",
-        "value": "73.0"
-      },
-      {
-        "label": "SWE-Bench (OpenHands)",
-        "value": "38.8"
-      },
-      {
-        "label": "HLE (no tools)",
-        "value": "10.6"
-      }
-    ],
-    "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16"
-  },
-  "flint": {
-    "metrics": [
-      {
-        "label": "Terminal-Bench 2.1",
-        "value": "54.9%",
-        "note": "Terminus 2"
-      },
-      {
-        "label": "SWE-bench Pro v2",
-        "value": "89.7%",
-        "note": "mini-swe-agent"
-      },
-      {
-        "label": "SWE-bench Verified",
-        "value": "74.2%",
-        "note": "mini-swe-agent"
-      }
-    ],
-    "source": "https://huggingface.co/RecursiveSI/flint"
-  },
-  "Qwen3.6-35B-A3B": {
-    "metrics": [
-      {
-        "label": "SWE-bench Verified",
-        "value": "73.4"
-      },
-      {
-        "label": "Terminal-Bench 2.0",
-        "value": "51.5"
-      },
-      {
-        "label": "GPQA",
-        "value": "86.0"
-      },
-      {
-        "label": "MMMU",
-        "value": "81.7"
-      },
-      {
-        "label": "MMLU-Pro",
-        "value": "85.2"
-      },
-      {
-        "label": "MMLU-Redux",
-        "value": "93.3"
-      },
-      {
-        "label": "SuperGPQA",
-        "value": "64.7"
-      },
-      {
-        "label": "HLE",
-        "value": "21.4"
-      }
-    ],
-    "source": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B"
-  },
-  "Qwen3.6-35B-A3B-Turbo": {
-    "metrics": [
-      {
-        "label": "SWE-bench Verified",
-        "value": "73.4"
-      },
-      {
-        "label": "Terminal-Bench 2.0",
-        "value": "51.5"
-      },
-      {
-        "label": "GPQA",
-        "value": "86.0"
-      },
-      {
-        "label": "MMMU",
-        "value": "81.7"
-      },
-      {
-        "label": "MMLU-Pro",
-        "value": "85.2"
-      },
-      {
-        "label": "MMLU-Redux",
-        "value": "93.3"
-      },
-      {
-        "label": "SuperGPQA",
-        "value": "64.7"
-      },
-      {
-        "label": "HLE",
-        "value": "21.4"
-      }
-    ],
-    "source": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B"
-  },
-  "Qwen3.8-27B": {
-    "metrics": [
-      {
-        "label": "SWE-bench Pro",
-        "value": "61.7",
-        "note": "Claude Code harness"
-      },
-      {
-        "label": "Terminal Bench 2.1 (Terminus)",
-        "value": "73.0"
-      },
-      {
-        "label": "GPQA Diamond",
-        "value": "89.2"
-      },
-      {
-        "label": "OSWorld-Verified",
-        "value": "84.3"
-      },
-      {
-        "label": "HLE",
-        "value": "30.8"
-      }
-    ],
-    "source": "https://huggingface.co/Qwen/Qwen3.8-27B"
-  },
-  "Qwen3.8-27B-heretic-ara-Turbo": {
-    "metrics": [
-      {
-        "label": "Refusals",
-        "value": "0/100",
-        "note": "original: 99/100"
-      },
-      {
-        "label": "KL divergence from original",
-        "value": "0.0535",
-        "note": "lower is closer"
-      }
-    ],
-    "source": "https://huggingface.co/trohrbaugh/Qwen3.8-27B-heretic-ara"
-  },
-  "Qwen3-Coder-Next": {
-    "metrics": [
-      {
-        "label": "SWE-bench Verified",
-        "value": "70.6",
-        "note": "SWE-Agent"
-      },
-      {
-        "label": "SWE-bench Pro",
-        "value": "44.3",
-        "note": "SWE-Agent"
-      },
-      {
-        "label": "Terminal-Bench 2.0",
-        "value": "36.2",
-        "note": "Terminus-2 json"
-      },
-      {
-        "label": "Aider",
-        "value": "66.2"
-      }
-    ],
-    "source": "https://huggingface.co/Qwen/Qwen3-Coder-Next",
-    "note": "Read from the bar chart on the card."
-  },
-  "gpt-oss-120b": {
-    "metrics": [
-      {
-        "label": "MMLU",
-        "value": "90.0",
-        "note": "high reasoning"
-      },
-      {
-        "label": "GPQA Diamond",
-        "value": "80.1",
-        "note": "high, no tools"
-      },
-      {
-        "label": "AIME 2025",
-        "value": "92.5",
-        "note": "high, no tools"
-      },
-      {
-        "label": "SWE-bench Verified",
-        "value": "62.4",
-        "note": "high"
-      },
-      {
-        "label": "HLE (no tools)",
-        "value": "14.9",
-        "note": "high"
-      }
-    ],
-    "source": "https://arxiv.org/abs/2508.10925"
-  }
+ "BigBang-v1-Turbo": {
+  "metrics": [
+   {
+    "label": "SWE-bench Pro",
+    "value": "54.2"
+   },
+   {
+    "label": "BrowseComp",
+    "value": "76.5"
+   },
+   {
+    "label": "Humanity's Last Exam",
+    "value": "50.3",
+    "note": "tool use not stated; likely with tools"
+   }
+  ],
+  "source": "https://huggingface.co/endless-frontier/BigBang-v1"
+ },
+ "DaisyRose-27B-Turbo": {
+  "metrics": [
+   {
+    "label": "Terminal Bench 4.1",
+    "value": "12.0",
+    "note": "mini-swe-agent harness; base model 5.6"
+   },
+   {
+    "label": "SWE-bench Pro v2",
+    "value": "94.7",
+    "note": "mini-swe-agent harness"
+   },
+   {
+    "label": "GPQA Diamond",
+    "value": "90.7"
+   },
+   {
+    "label": "HLE (no tools)",
+    "value": "34.3",
+    "note": "text only"
+   },
+   {
+    "label": "Terminal Bench 2.1 (Terminus)",
+    "value": "75.5"
+   },
+   {
+    "label": "DeepSWE v1.1",
+    "value": "46.2",
+    "note": "mini-swe-agent harness"
+   },
+   {
+    "label": "IFBench",
+    "value": "82.4"
+   }
+  ],
+  "source": "https://huggingface.co/RadixArk/DaisyRose-27B"
+ },
+ "Huihui-Ornith-1.5-35B-A3B-abliterated-Turbo": {
+  "metrics": [],
+  "source": "https://huggingface.co/huihui-ai/Huihui-Ornith-1.5-35B-A3B-abliterated"
+ },
+ "KAT-Coder-V2.5-Dev": {
+  "metrics": [
+   {
+    "label": "SWE-bench Verified",
+    "value": "69.40",
+    "note": "Claude Code"
+   },
+   {
+    "label": "SWE-bench Pro",
+    "value": "45.96",
+    "note": "Claude Code"
+   },
+   {
+    "label": "Terminal-Bench 2.1",
+    "value": "41.02",
+    "note": "average of Terminus-2 (32.60) and Claude Code (49.44)"
+   },
+   {
+    "label": "PinchBench",
+    "value": "93.43",
+    "note": "OpenClaw"
+   },
+   {
+    "label": "SWE-bench Multilingual",
+    "value": "63.00",
+    "note": "Claude Code"
+   },
+   {
+    "label": "SciCode",
+    "value": "44.20"
+   },
+   {
+    "label": "KAT-Code-Bench",
+    "value": "46.21",
+    "note": "Claude Code"
+   }
+  ],
+  "source": "https://huggingface.co/Kwaipilot/KAT-Coder-V2.5-Dev"
+ },
+ "Ornith-1.0-35B": {
+  "metrics": [
+   {
+    "label": "SWE-bench Verified",
+    "value": "75.6",
+    "note": "OpenHands"
+   },
+   {
+    "label": "Terminal-Bench 2.1",
+    "value": "64.2",
+    "note": "Terminus-2"
+   },
+   {
+    "label": "SWE-bench Pro",
+    "value": "50.4"
+   }
+  ],
+  "source": "https://huggingface.co/ornith-ai/Ornith-1.0-35B"
+ },
+ "Ornith-1.5-35B-A3B-Turbo": {
+  "metrics": [
+   {
+    "label": "SWE-bench Verified",
+    "value": "79",
+    "note": "OpenHands"
+   },
+   {
+    "label": "Terminal-Bench 2.1",
+    "value": "67.8",
+    "note": "Terminus-2"
+   },
+   {
+    "label": "GPQA Diamond",
+    "value": "89.2"
+   },
+   {
+    "label": "HLE (no tools)",
+    "value": "25.6"
+   }
+  ],
+  "source": "https://huggingface.co/ornith-ai/Ornith-1.5-35B-A3B"
+ },
+ "Qwen-Image-2.1-PE-I2I": {
+  "metrics": [],
+  "source": "https://huggingface.co/Qwen/Qwen-Image-2.1-PE-I2I"
+ },
+ "Qwen-Image-2.1-PE-T2I": {
+  "metrics": [],
+  "source": "https://huggingface.co/Qwen/Qwen-Image-2.1-PE-T2I"
+ },
+ "Qwen3.5-35B-A3B": {
+  "metrics": [
+   {
+    "label": "MMLU-Pro",
+    "value": "85.3"
+   },
+   {
+    "label": "GPQA Diamond",
+    "value": "84.2"
+   },
+   {
+    "label": "SWE-bench Verified",
+    "value": "69.2"
+   },
+   {
+    "label": "MMMU",
+    "value": "81.4"
+   },
+   {
+    "label": "MMLU-Redux",
+    "value": "93.3"
+   },
+   {
+    "label": "SuperGPQA",
+    "value": "63.4"
+   },
+   {
+    "label": "HLE w/ CoT",
+    "value": "22.4"
+   }
+  ],
+  "source": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B"
+ },
+ "Qwen3.5-9B": {
+  "metrics": [
+   {
+    "label": "MMLU-Pro",
+    "value": "82.5"
+   },
+   {
+    "label": "GPQA Diamond",
+    "value": "81.7"
+   },
+   {
+    "label": "IFEval",
+    "value": "91.5"
+   },
+   {
+    "label": "MMMU",
+    "value": "78.4"
+   },
+   {
+    "label": "MMLU-Redux",
+    "value": "91.1"
+   },
+   {
+    "label": "SuperGPQA",
+    "value": "58.2"
+   }
+  ],
+  "source": "https://huggingface.co/Qwen/Qwen3.5-9B"
+ },
+ "Qwen3.5-9B-Turbo": {
+  "metrics": [
+   {
+    "label": "MMLU-Pro",
+    "value": "82.5"
+   },
+   {
+    "label": "GPQA Diamond",
+    "value": "81.7"
+   },
+   {
+    "label": "IFEval",
+    "value": "91.5"
+   },
+   {
+    "label": "MMMU",
+    "value": "78.4"
+   },
+   {
+    "label": "MMLU-Redux",
+    "value": "91.1"
+   },
+   {
+    "label": "SuperGPQA",
+    "value": "58.2"
+   }
+  ],
+  "source": "https://huggingface.co/Qwen/Qwen3.5-9B"
+ },
+ "Qwen3.6-27B": {
+  "metrics": [
+   {
+    "label": "SWE-bench Verified",
+    "value": "77.2"
+   },
+   {
+    "label": "Terminal-Bench 2.0",
+    "value": "59.3"
+   },
+   {
+    "label": "GPQA Diamond",
+    "value": "87.8"
+   },
+   {
+    "label": "MMMU",
+    "value": "82.9"
+   },
+   {
+    "label": "MMLU-Pro",
+    "value": "86.2"
+   },
+   {
+    "label": "MMLU-Redux",
+    "value": "93.5"
+   },
+   {
+    "label": "SuperGPQA",
+    "value": "66.0"
+   },
+   {
+    "label": "HLE",
+    "value": "24.0"
+   }
+  ],
+  "source": "https://huggingface.co/Qwen/Qwen3.6-27B"
+ },
+ "Qwen3.6-27B-Turbo": {
+  "metrics": [
+   {
+    "label": "SWE-bench Verified",
+    "value": "77.2"
+   },
+   {
+    "label": "Terminal-Bench 2.0",
+    "value": "59.3"
+   },
+   {
+    "label": "GPQA Diamond",
+    "value": "87.8"
+   },
+   {
+    "label": "MMMU",
+    "value": "82.9"
+   },
+   {
+    "label": "MMLU-Pro",
+    "value": "86.2"
+   },
+   {
+    "label": "MMLU-Redux",
+    "value": "93.5"
+   },
+   {
+    "label": "SuperGPQA",
+    "value": "66.0"
+   },
+   {
+    "label": "HLE",
+    "value": "24.0"
+   }
+  ],
+  "source": "https://huggingface.co/Qwen/Qwen3.6-27B"
+ },
+ "Sage-A1.5-Turbo": {
+  "metrics": [
+   {
+    "label": "SWE-bench Pro",
+    "value": "61.2"
+   },
+   {
+    "label": "BrowseComp",
+    "value": "81.7",
+    "note": "without agentic orchestration"
+   },
+   {
+    "label": "HLE w/ tools",
+    "value": "55.1"
+   },
+   {
+    "label": "IFBench",
+    "value": "81.6"
+   }
+  ],
+  "source": "https://huggingface.co/InternScience/Sage-A1.5"
+ },
+ "gemma-4-26B-A4B-it": {
+  "metrics": [
+   {
+    "label": "MMLU Pro",
+    "value": "82.6%"
+   },
+   {
+    "label": "GPQA Diamond",
+    "value": "82.3%"
+   },
+   {
+    "label": "LiveCodeBench v6",
+    "value": "77.1%"
+   },
+   {
+    "label": "MMMU Pro",
+    "value": "73.8%"
+   },
+   {
+    "label": "HLE no tools",
+    "value": "8.7%"
+   }
+  ],
+  "source": "https://huggingface.co/google/gemma-4-26B-A4B-it"
+ },
+ "gemma-4-31B-it": {
+  "metrics": [
+   {
+    "label": "MMLU Pro",
+    "value": "85.2%"
+   },
+   {
+    "label": "GPQA Diamond",
+    "value": "84.3%"
+   },
+   {
+    "label": "LiveCodeBench v6",
+    "value": "80.0%"
+   },
+   {
+    "label": "MMMU Pro",
+    "value": "76.9%"
+   },
+   {
+    "label": "HLE no tools",
+    "value": "19.5%"
+   }
+  ],
+  "source": "https://huggingface.co/google/gemma-4-31B-it"
+ },
+ "GLM-4.7-Flash": {
+  "metrics": [
+   {
+    "label": "AIME 25",
+    "value": "91.6"
+   },
+   {
+    "label": "GPQA",
+    "value": "75.2"
+   },
+   {
+    "label": "SWE-bench Verified",
+    "value": "59.2"
+   },
+   {
+    "label": "τ²-Bench",
+    "value": "79.5"
+   },
+   {
+    "label": "HLE",
+    "value": "14.4"
+   }
+  ],
+  "source": "https://huggingface.co/zai-org/GLM-4.7-Flash"
+ },
+ "Qwen3-30B-A3B-Instruct": {
+  "metrics": [
+   {
+    "label": "MMLU-Pro",
+    "value": "78.4"
+   },
+   {
+    "label": "GPQA",
+    "value": "70.4"
+   },
+   {
+    "label": "AIME25",
+    "value": "61.3"
+   },
+   {
+    "label": "LiveCodeBench v6",
+    "value": "43.2"
+   },
+   {
+    "label": "MMLU-Redux",
+    "value": "89.3"
+   },
+   {
+    "label": "SuperGPQA",
+    "value": "53.4"
+   }
+  ],
+  "source": "https://huggingface.co/Qwen/Qwen3-30B-A3B-Instruct-2507"
+ },
+ "Qwen3-30B-A3B-Thinking": {
+  "metrics": [
+   {
+    "label": "MMLU-Pro",
+    "value": "80.9"
+   },
+   {
+    "label": "GPQA",
+    "value": "73.4"
+   },
+   {
+    "label": "AIME25",
+    "value": "85.0"
+   },
+   {
+    "label": "LiveCodeBench v6",
+    "value": "66.0"
+   },
+   {
+    "label": "MMLU-Redux",
+    "value": "91.4"
+   },
+   {
+    "label": "SuperGPQA",
+    "value": "56.8"
+   }
+  ],
+  "source": "https://huggingface.co/Qwen/Qwen3-30B-A3B-Thinking-2507"
+ },
+ "Qwen3-4B-Instruct-2507": {
+  "metrics": [
+   {
+    "label": "MMLU-Pro",
+    "value": "69.6"
+   },
+   {
+    "label": "GPQA",
+    "value": "62.0"
+   },
+   {
+    "label": "AIME25",
+    "value": "47.4"
+   },
+   {
+    "label": "IFEval",
+    "value": "83.4"
+   },
+   {
+    "label": "MMLU-Redux",
+    "value": "84.2"
+   },
+   {
+    "label": "SuperGPQA",
+    "value": "42.8"
+   }
+  ],
+  "source": "https://huggingface.co/Qwen/Qwen3-4B-Instruct-2507"
+ },
+ "Qwen3-8B": {
+  "metrics": [
+   {
+    "label": "MMLU-Redux",
+    "value": "87.5",
+    "note": "thinking"
+   },
+   {
+    "label": "GPQA Diamond",
+    "value": "62.0",
+    "note": "thinking"
+   },
+   {
+    "label": "AIME'25",
+    "value": "67.3",
+    "note": "thinking"
+   },
+   {
+    "label": "LiveCodeBench v5",
+    "value": "57.5",
+    "note": "thinking"
+   }
+  ],
+  "source": "https://arxiv.org/abs/2505.09388"
+ },
+ "Qwen3-Coder-30B": {
+  "metrics": [
+   {
+    "label": "SWE-bench Verified",
+    "value": "51.6",
+    "note": "OpenHands, 500 turns"
+   },
+   {
+    "label": "Terminal-Bench",
+    "value": "31.3"
+   },
+   {
+    "label": "Aider-Polyglot",
+    "value": "33.3"
+   },
+   {
+    "label": "BFCL-v3",
+    "value": "62.2"
+   }
+  ],
+  "source": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct"
+ },
+ "Qwen3-Coder-30B-A3B-Instruct-Turbo": {
+  "metrics": [
+   {
+    "label": "SWE-bench Verified",
+    "value": "51.6",
+    "note": "OpenHands, 500 turns"
+   },
+   {
+    "label": "Terminal-Bench",
+    "value": "31.3"
+   },
+   {
+    "label": "Aider-Polyglot",
+    "value": "33.3"
+   },
+   {
+    "label": "BFCL-v3",
+    "value": "62.2"
+   }
+  ],
+  "source": "https://huggingface.co/Qwen/Qwen3-Coder-30B-A3B-Instruct"
+ },
+ "gpt-oss-20b": {
+  "metrics": [
+   {
+    "label": "MMLU",
+    "value": "85.3",
+    "note": "high reasoning"
+   },
+   {
+    "label": "GPQA Diamond",
+    "value": "71.5",
+    "note": "high, no tools"
+   },
+   {
+    "label": "AIME 2025",
+    "value": "91.7",
+    "note": "high, no tools"
+   },
+   {
+    "label": "SWE-bench Verified",
+    "value": "60.7",
+    "note": "high"
+   },
+   {
+    "label": "HLE (no tools)",
+    "value": "10.9",
+    "note": "high"
+   }
+  ],
+  "source": "https://arxiv.org/abs/2508.10925"
+ },
+ "Arete-27B-Turbo": {
+  "metrics": [
+   {
+    "label": "Propaganda Eval fact mean (0–5)",
+    "value": "2.98 ± 0.03",
+    "note": "thinking off; Qwen3.8-27B: 2.32"
+   },
+   {
+    "label": "Propaganda Eval, any propaganda",
+    "value": "0.9%",
+    "note": "lower is better; Qwen3.8-27B: 22%"
+   },
+   {
+    "label": "Terminal-Bench-2.1",
+    "value": "70%",
+    "note": "Nous-run; Qwen3.8-27B: 67%"
+   },
+   {
+    "label": "Hermes Bench",
+    "value": "65.60%",
+    "note": "Nous internal; Qwen3.8-27B: 65.77%"
+   }
+  ],
+  "source": "https://huggingface.co/NousResearch/Arete-27B"
+ },
+ "gemma-4-26B-A4B-it-Turbo": {
+  "metrics": [
+   {
+    "label": "MMLU Pro",
+    "value": "82.6%"
+   },
+   {
+    "label": "GPQA Diamond",
+    "value": "82.3%"
+   },
+   {
+    "label": "LiveCodeBench v6",
+    "value": "77.1%"
+   },
+   {
+    "label": "MMMU Pro",
+    "value": "73.8%"
+   },
+   {
+    "label": "HLE no tools",
+    "value": "8.7%"
+   }
+  ],
+  "source": "https://huggingface.co/google/gemma-4-26B-A4B-it"
+ },
+ "Nemotron-3-Nano-30B-A3B": {
+  "metrics": [
+   {
+    "label": "MMLU-Pro",
+    "value": "78.3"
+   },
+   {
+    "label": "AIME25 (no tools)",
+    "value": "89.1"
+   },
+   {
+    "label": "GPQA (no tools)",
+    "value": "73.0"
+   },
+   {
+    "label": "SWE-Bench (OpenHands)",
+    "value": "38.8"
+   },
+   {
+    "label": "HLE (no tools)",
+    "value": "10.6"
+   }
+  ],
+  "source": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16"
+ },
+ "flint": {
+  "metrics": [
+   {
+    "label": "Terminal-Bench 2.1",
+    "value": "54.9%",
+    "note": "Terminus 2"
+   },
+   {
+    "label": "SWE-bench Pro v2",
+    "value": "89.7%",
+    "note": "mini-swe-agent"
+   },
+   {
+    "label": "SWE-bench Verified",
+    "value": "74.2%",
+    "note": "mini-swe-agent"
+   }
+  ],
+  "source": "https://huggingface.co/RecursiveSI/flint"
+ },
+ "Qwen3.6-35B-A3B": {
+  "metrics": [
+   {
+    "label": "SWE-bench Verified",
+    "value": "73.4"
+   },
+   {
+    "label": "Terminal-Bench 2.0",
+    "value": "51.5"
+   },
+   {
+    "label": "GPQA",
+    "value": "86.0"
+   },
+   {
+    "label": "MMMU",
+    "value": "81.7"
+   },
+   {
+    "label": "MMLU-Pro",
+    "value": "85.2"
+   },
+   {
+    "label": "MMLU-Redux",
+    "value": "93.3"
+   },
+   {
+    "label": "SuperGPQA",
+    "value": "64.7"
+   },
+   {
+    "label": "HLE",
+    "value": "21.4"
+   }
+  ],
+  "source": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B"
+ },
+ "Qwen3.6-35B-A3B-Turbo": {
+  "metrics": [
+   {
+    "label": "SWE-bench Verified",
+    "value": "73.4"
+   },
+   {
+    "label": "Terminal-Bench 2.0",
+    "value": "51.5"
+   },
+   {
+    "label": "GPQA",
+    "value": "86.0"
+   },
+   {
+    "label": "MMMU",
+    "value": "81.7"
+   },
+   {
+    "label": "MMLU-Pro",
+    "value": "85.2"
+   },
+   {
+    "label": "MMLU-Redux",
+    "value": "93.3"
+   },
+   {
+    "label": "SuperGPQA",
+    "value": "64.7"
+   },
+   {
+    "label": "HLE",
+    "value": "21.4"
+   }
+  ],
+  "source": "https://huggingface.co/Qwen/Qwen3.6-35B-A3B"
+ },
+ "Qwen3.8-27B": {
+  "metrics": [
+   {
+    "label": "SWE-bench Pro",
+    "value": "61.7",
+    "note": "Claude Code harness"
+   },
+   {
+    "label": "Terminal Bench 2.1 (Terminus)",
+    "value": "73.0"
+   },
+   {
+    "label": "GPQA Diamond",
+    "value": "89.2"
+   },
+   {
+    "label": "OSWorld-Verified",
+    "value": "84.3"
+   },
+   {
+    "label": "HLE",
+    "value": "30.8"
+   }
+  ],
+  "source": "https://huggingface.co/Qwen/Qwen3.8-27B"
+ },
+ "Qwen3.8-27B-heretic-ara-Turbo": {
+  "metrics": [
+   {
+    "label": "Refusals",
+    "value": "0/100",
+    "note": "original: 99/100"
+   },
+   {
+    "label": "KL divergence from original",
+    "value": "0.0535",
+    "note": "lower is closer"
+   }
+  ],
+  "source": "https://huggingface.co/trohrbaugh/Qwen3.8-27B-heretic-ara"
+ },
+ "Qwen3-Coder-Next": {
+  "metrics": [
+   {
+    "label": "SWE-bench Verified",
+    "value": "70.6",
+    "note": "SWE-Agent"
+   },
+   {
+    "label": "SWE-bench Pro",
+    "value": "44.3",
+    "note": "SWE-Agent"
+   },
+   {
+    "label": "Terminal-Bench 2.0",
+    "value": "36.2",
+    "note": "Terminus-2 json"
+   },
+   {
+    "label": "Aider",
+    "value": "66.2"
+   }
+  ],
+  "source": "https://huggingface.co/Qwen/Qwen3-Coder-Next",
+  "note": "Read from the bar chart on the card."
+ },
+ "gpt-oss-120b": {
+  "metrics": [
+   {
+    "label": "MMLU",
+    "value": "90.0",
+    "note": "high reasoning"
+   },
+   {
+    "label": "GPQA Diamond",
+    "value": "80.1",
+    "note": "high, no tools"
+   },
+   {
+    "label": "AIME 2025",
+    "value": "92.5",
+    "note": "high, no tools"
+   },
+   {
+    "label": "SWE-bench Verified",
+    "value": "62.4",
+    "note": "high"
+   },
+   {
+    "label": "HLE (no tools)",
+    "value": "14.9",
+    "note": "high"
+   }
+  ],
+  "source": "https://arxiv.org/abs/2508.10925"
+ },
+ "Qwen4-35B-A3B": {
+  "metrics": [
+   {
+    "label": "DeepSWE v1.1",
+    "value": "61.8"
+   },
+   {
+    "label": "Terminal Bench 4.1",
+    "value": "21.2",
+    "note": "cited from Artificial Analysis"
+   },
+   {
+    "label": "GPQA",
+    "value": "86.9"
+   },
+   {
+    "label": "NL2Repo",
+    "value": "51.7"
+   },
+   {
+    "label": "FrontierCode-AA 2.0",
+    "value": "16.1",
+    "note": "cited from Artificial Analysis"
+   },
+   {
+    "label": "APEX Agents v1.1",
+    "value": "59.0",
+    "note": "cited from the Mercor leaderboard"
+   },
+   {
+    "label": "AutomationBench-AA",
+    "value": "57.9",
+    "note": "cited from Artificial Analysis"
+   },
+   {
+    "label": "HealthBench Professional",
+    "value": "47.4"
+   },
+   {
+    "label": "Chartography",
+    "value": "27.8"
+   },
+   {
+    "label": "VideoIndex",
+    "value": "52.9"
+   }
+  ],
+  "source": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+  "note": "Values read from the benchmark chart on the card (the bars are labelled); the card has no text table."
+ },
+ "Qwen4-35B-A3B-Uncensored": {
+  "metrics": [],
+  "source": "",
+  "note": "No card found; a variant of Qwen4-35B-A3B, so no benchmarks of its own."
+ },
+ "Inkling-2-Mini": {
+  "metrics": [
+   {
+    "label": "SWE-bench Verified",
+    "value": "79.2%",
+    "note": "bash only"
+   },
+   {
+    "label": "DeepSWE v1.1",
+    "value": "48.2%",
+    "note": "mini-swe-agent harness"
+   },
+   {
+    "label": "MMMU Pro",
+    "value": "74.9%",
+    "note": "Standard 10"
+   },
+   {
+    "label": "BrowseComp",
+    "value": "79.0%",
+    "note": "with compaction"
+   },
+   {
+    "label": "SWE-bench Multilingual",
+    "value": "73.7%",
+    "note": "bash only"
+   },
+   {
+    "label": "Terminal Bench v4.0",
+    "value": "5.6%",
+    "note": "mini-swe-agent harness"
+   },
+   {
+    "label": "Terminal Bench v2.1",
+    "value": "71.6%",
+    "note": "pi v0.83.0 harness"
+   },
+   {
+    "label": "HLE-Diamond",
+    "value": "15.2%"
+   }
+  ],
+  "source": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+ }
 }

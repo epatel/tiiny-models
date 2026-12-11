@@ -385,5 +385,14 @@
  "MiniMax-H3-Turbo": {
   "metrics": [],
   "source": "https://huggingface.co/lightx2v/Minimax-h3-Turbo"
+ },
+ "LTX-2.5-distilled": {
+  "metrics": [],
+  "source": "https://huggingface.co/Lightricks/LTX-2.5"
+ },
+ "Pika-H3-Flex-Turbo": {
+  "metrics": [],
+  "source": "https://huggingface.co/Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
+  "note": "LoRA adapter; no benchmarks of its own."
  }
 }

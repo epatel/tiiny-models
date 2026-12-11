@@ -1,4 +1,4 @@
-# All Tiiny store models, from `tai download` (not on the device) plus `tai models` (on it, including Hugging Face imports) (name|type|model id). Updated: 2026-12-10
+# All Tiiny store models, from `tai download` (not on the device) plus `tai models` (on it, including Hugging Face imports) (name|type|model id). Updated: 2026-12-11
 Fun-ASR-MLT-Nano|ASR|FunAudioLLM/Fun-ASR-MLT-Nano
 Fun-ASR-Nano|ASR|FunAudioLLM/Fun-ASR-Nano
 MOSS-Transcribe-Diarize|ASR|OpenMOSS-Team/MOSS-Transcribe-Diarize
@@ -26,6 +26,9 @@ gemma-4-26B-A4B-it|Image-Text-to-Text|google/gemma-4-26B-A4B-it
 gemma-4-26B-A4B-it-Turbo|Image-Text-to-Text|google/gemma-4-26B-A4B-it-Turbo
 gemma-4-31B-it|Image-Text-to-Text|google/gemma-4-31B-it
 KAT-Coder-V2.5-Dev|Image-Text-to-Text|3p4dm4/KAT-Coder-V2.5-Dev
+Qwen4-35B-A3B|Image-Text-to-Text|Qwen/Qwen4-35B-A3B
+Qwen4-35B-A3B-Uncensored|Image-Text-to-Text|orcarouter/Qwen4-35B-A3B-Uncensored
+Inkling-2-Mini|Image-Text-to-Text|thinkingmachines/Inkling-2-Mini
 Hunyuan3D-2.1|Image-to-3D|Tencent/Hunyuan3d-2.1
 TRELLIS.2-4B|Image-to-3D|microsoft/TRELLIS.2-4B
 Pixal3D|Image-to-3D|TencentARC/Pixal3D
@@ -109,3 +112,5 @@ VibeVoice-Realtime-0.5B|Text-to-Speech|microsoft/VibeVoice-Realtime-0.5B
 VoxCPM2|Text-to-Speech|openbmb/VoxCPM2
 supertonic-3|Text-to-Speech|Supertone/supertonic-3
 MiniMax-H3-Turbo|Text-to-Video|lightx2v/MiniMax-H3-Turbo
+LTX-2.5-distilled|Text-to-Video|Lightricks/LTX-2.5-distilled
+Pika-H3-Flex-Turbo|Text-to-Video|Pika-Labs/Pika-H3-Flex-Turbo
