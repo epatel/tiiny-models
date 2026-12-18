@@ -81,7 +81,9 @@ def media_html(name):
 
 
 def usage_html(name, typ):
-    cmd = MODELS.get(name, {}).get("usage") or USAGE.get(typ, "").format(m=name)
+    info = MODELS.get(name, {})
+    # "usage": null means no example fits the model, so none is shown.
+    cmd = info["usage"] if "usage" in info else USAGE.get(typ, "").format(m=name)
     if not cmd:
         return ""
     return (f'<div class="usage"><span>Try</span><button class="copy" type="button" data-cmd="{esc(cmd)}" '

@@ -472,7 +472,8 @@
   "captions": [
    "Humming to singing (melody-based)",
    "Speech prompt to singing (score-based)"
-  ]
+  ],
+  "usage": null
  },
  "Ming-Image-0.2-Design": {
   "desc": "inclusionAI's 6B design-image model for e-commerce hero images, UI design drafts and spatial renderings; this version improves complex composition, lighting and text rendering.",
