@@ -1,12 +1,12 @@
 {
  "AceStep-XL-Base": {
   "metrics": [],
-  "source": "https://huggingface.co/ACE-Step/acestep-v15-xl-base",
+  "source": "https://huggingface.co/ACE-Music/acestep-v15-xl-base",
   "note": "Card gives only qualitative quality/diversity ratings; no per-variant numbers found."
  },
  "AceStep-XL-Turbo": {
   "metrics": [],
-  "source": "https://huggingface.co/ACE-Step/acestep-v15-xl-turbo",
+  "source": "https://huggingface.co/ACE-Music/acestep-v15-xl-turbo",
   "note": "Card gives only qualitative quality/diversity ratings; no per-variant numbers found."
  },
  "Foundation-1": {

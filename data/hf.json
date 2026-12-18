@@ -12,6 +12,7 @@
    "language": [
     "zh",
     "en",
+    "yue",
     "ja",
     "ko",
     "vi",
@@ -58,15 +59,7 @@
     "zh",
     "en",
     "ja",
-    "ko",
     "yue",
-    "vi",
-    "id",
-    "th",
-    "ms",
-    "tl",
-    "ar",
-    "hi",
     "multilingual"
    ]
   }
@@ -583,7 +576,7 @@
   "pipeline": "image-text-to-text",
   "card": {
    "license": "apache-2.0",
-   "base_model": null,
+   "base_model": "thinkingmachines/Inkling-2-Mini-Base",
    "language": null
   }
  },
@@ -793,8 +786,8 @@
   "name": "AceStep-XL-Base",
   "type": "Music Generation",
   "id": "ACE-Step/AceStep-XL-Base",
-  "hf_id": "ACE-Step/acestep-v15-xl-base",
-  "via": "ACE-Step/acestep-v15-xl-base",
+  "hf_id": "ACE-Music/acestep-v15-xl-base",
+  "via": "ACE-Music/acestep-v15-xl-base",
   "pipeline": "text-to-audio",
   "card": {
    "license": "mit",
@@ -806,8 +799,8 @@
   "name": "AceStep-XL-Turbo",
   "type": "Music Generation",
   "id": "ACE-Step/AceStep-XL-Turbo",
-  "hf_id": "ACE-Step/acestep-v15-xl-turbo",
-  "via": "ACE-Step/acestep-v15-xl-turbo",
+  "hf_id": "ACE-Music/acestep-v15-xl-turbo",
+  "via": "ACE-Music/acestep-v15-xl-turbo",
   "pipeline": "text-to-audio",
   "card": {
    "license": "mit",
