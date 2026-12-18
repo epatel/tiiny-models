@@ -1,4 +1,4 @@
-# All Tiiny store models, from `tai download` (not on the device) plus `tai models` (on it, including Hugging Face imports) (name|type|model id). Updated: 2026-12-11
+# All Tiiny store models, from `tai download` (not on the device) plus `tai models` (on it, including Hugging Face imports) (name|type|model id). Updated: 2026-12-18
 Fun-ASR-MLT-Nano|ASR|FunAudioLLM/Fun-ASR-MLT-Nano
 Fun-ASR-Nano|ASR|FunAudioLLM/Fun-ASR-Nano
 MOSS-Transcribe-Diarize|ASR|OpenMOSS-Team/MOSS-Transcribe-Diarize
@@ -29,6 +29,9 @@ KAT-Coder-V2.5-Dev|Image-Text-to-Text|3p4dm4/KAT-Coder-V2.5-Dev
 Qwen4-35B-A3B|Image-Text-to-Text|Qwen/Qwen4-35B-A3B
 Qwen4-35B-A3B-Uncensored|Image-Text-to-Text|orcarouter/Qwen4-35B-A3B-Uncensored
 Inkling-2-Mini|Image-Text-to-Text|thinkingmachines/Inkling-2-Mini
+Unlimited-SVG|Image-Text-to-Text|baidu/Unlimited-SVG
+gemma-4-E4B-it|Image-Text-to-Text|google/gemma-4-E4B-it
+occamy-1.0|Image-Text-to-Text|Accio-Lab/occamy-1.0
 Hunyuan3D-2.1|Image-to-3D|Tencent/Hunyuan3d-2.1
 TRELLIS.2-4B|Image-to-3D|microsoft/TRELLIS.2-4B
 Pixal3D|Image-to-3D|TencentARC/Pixal3D
@@ -44,6 +47,8 @@ AceStep-XL-Turbo|Music Generation|ACE-Step/AceStep-XL-Turbo
 Foundation-1|Music Generation|RoyalCities/Foundation-1
 SongGeneration-v2-large|Music Generation|tencent/SongGeneration-v2-large
 YuE2-3B|Music Generation|m-a-p/YuE2-3B
+ACE-Music-V1-Flash|Music Generation|ACE-Music/ACE-Music-V1-Flash
+SoulX-Singer|Music Generation|Soul-AILab/SoulX-Singer
 KnowLine-35B-A3B-Gen1.5|Text Classification|PelaAI/KnowLine-35B-A3B-Gen1.5
 KnowLine-4B-Gen5.5|Text Classification|PelaAI/KnowLine-4B-Gen5.5
 clef|Text Classification|Cloudflare/clef
@@ -99,6 +104,7 @@ Z-Image-Turbo|Text-to-Image|Tongyi-MAI/Z-Image-Turbo
 Z-Image-Turbo-CharacterDesignSheet|Text-to-Image|YeiYeiArt/Z-Image-Turbo-CharacterDesignSheet
 Z-Image-Turbo-Children-Drawing|Text-to-Image|Tongyi-MAI/Z-Image-Turbo-Children-Drawing
 Z-Image-Turbo-Creating-Realistic|Text-to-Image|TaoBaiBai2025/Z-Image-Turbo-Creating-Realistic
+Ming-Image-0.2-Design|Text-to-Image|inclusionAI/Ming-Image-0.2-Design
 Fun-CosyVoice3-0.5B-2512|Text-to-Speech|FunAudioLLM/Fun-CosyVoice3-0.5B-2512
 Kokoro-82M|Text-to-Speech|hexgrad/Kokoro-82M
 MOSS-TTS-Local-Transformer-v1.5|Text-to-Speech|OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5
@@ -114,3 +120,4 @@ supertonic-3|Text-to-Speech|Supertone/supertonic-3
 MiniMax-H3-Turbo|Text-to-Video|lightx2v/MiniMax-H3-Turbo
 LTX-2.5-distilled|Text-to-Video|Lightricks/LTX-2.5-distilled
 Pika-H3-Flex-Turbo|Text-to-Video|Pika-Labs/Pika-H3-Flex-Turbo
+Wan2.2-TI2V-5B-Turbo|Text-to-Video|Wan-AI/Wan2.2-TI2V-5B-Turbo

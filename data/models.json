@@ -449,5 +449,39 @@
  "Pika-H3-Flex-Turbo": {
   "desc": "Pika H3 Flex fused with few-step distills of MiniMax-H3 into one LoRA: video with synchronized audio in 2, 4 or 8 steps.",
   "note": "A LoRA for MiniMax-H3; linked to Pika-Labs/Pika-H3-Flex-Turbo-LoRA."
+ },
+ "Unlimited-SVG": {
+  "desc": "Baidu's image-to-SVG model, built on DeepSeek-OCR: it traces a picture into SVG code. It compresses a 2048×2048 image into 1,024 vision tokens and activates about 0.5B parameters per token, so even SVGs over 10,000 tokens are written quickly.",
+  "usage": "tai ask -m Unlimited-SVG -f diagram.png \"SVG:\" > diagram.svg"
+ },
+ "gemma-4-E4B-it": {
+  "desc": "Google DeepMind's small Gemma 4 model (4.5B effective parameters, 8B with embeddings), instruction-tuned; text, image and audio input, 128K context."
+ },
+ "occamy-1.0": {
+  "desc": "Accio Lab's agentic model, post-trained from Qwen3.6-35B-A3B (35B, 3B active) for long, multi-step work with search, code, tools, files and office software."
+ },
+ "ACE-Music-V1-Flash": {
+  "desc": "The local edition of ACE Music v1: whole songs up to 10 minutes, sung in 30 languages or instrumental, from a description and optional lyrics. It is a looped transformer built on Qwen3.5 2B.",
+  "note": "No audio examples on the model card, project page or GitHub repository.",
+  "link": "https://acemusic.ai/acemusic-v1-flash/"
+ },
+ "SoulX-Singer": {
+  "desc": "Soul AI Lab's zero-shot singing voice synthesis: it sings lyrics to a melody (F0 contour) or a MIDI score in the voice of a short reference clip, even for singers it was not trained on.",
+  "note": "It sings a given melody or score rather than writing a song from a prompt; tai music has no option for a reference voice or a score.",
+  "link": "https://soul-ailab.github.io/soulx-singer/",
+  "captions": [
+   "Humming to singing (melody-based)",
+   "Speech prompt to singing (score-based)"
+  ]
+ },
+ "Ming-Image-0.2-Design": {
+  "desc": "inclusionAI's 6B design-image model for e-commerce hero images, UI design drafts and spatial renderings; this version improves complex composition, lighting and text rendering.",
+  "captions": [
+   "E-commerce hero images (first frame of the maker's slideshow)",
+   "Web design (first frame of the maker's slideshow)"
+  ]
+ },
+ "Wan2.2-TI2V-5B-Turbo": {
+  "desc": "Tiiny's Turbo build of Wan2.2-TI2V-5B: Wan's 5B text-and-image-to-video model, 720p at 24 fps through a high-compression VAE."
  }
 }

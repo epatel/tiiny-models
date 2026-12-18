@@ -394,5 +394,40 @@
   "metrics": [],
   "source": "https://huggingface.co/Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
   "note": "LoRA adapter; no benchmarks of its own."
+ },
+ "ACE-Music-V1-Flash": {
+  "metrics": [
+   {
+    "label": "WildSongBench SongBench mean",
+    "value": "6.582"
+   },
+   {
+    "label": "SongEval mean",
+    "value": "4.291"
+   },
+   {
+    "label": "Q3O (prompt adherence)",
+    "value": "4.791"
+   },
+   {
+    "label": "PER (lower is better)",
+    "value": "0.0949"
+   }
+  ],
+  "source": "https://huggingface.co/ACE-Music/ACE-Music-V1-Flash",
+  "note": "WildSongBench, 192 prompts; two songs per prompt, the one with the lower phoneme error rate scored."
+ },
+ "SoulX-Singer": {
+  "metrics": [],
+  "source": "https://huggingface.co/Soul-AILab/SoulX-Singer"
+ },
+ "Ming-Image-0.2-Design": {
+  "metrics": [],
+  "source": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design",
+  "note": "The card gives only a rank (#1 open-weights model on the Artificial Analysis text-to-image leaderboard, Nov 25, 2026), no scores."
+ },
+ "Wan2.2-TI2V-5B-Turbo": {
+  "metrics": [],
+  "source": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B"
  }
 }

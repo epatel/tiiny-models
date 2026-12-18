@@ -958,5 +958,57 @@
       }
     ],
     "source": "https://huggingface.co/thinkingmachines/Inkling-2-Mini"
+  },
+  "Unlimited-SVG": {
+    "metrics": [
+      {
+        "label": "Unlimited SVG Bench (overall)",
+        "value": "68.6",
+        "note": "out of 100; the maker's own benchmark"
+      }
+    ],
+    "source": "https://huggingface.co/baidu/Unlimited-SVG"
+  },
+  "gemma-4-E4B-it": {
+    "metrics": [
+      {
+        "label": "MMLU Pro",
+        "value": "69.4%"
+      },
+      {
+        "label": "GPQA Diamond",
+        "value": "58.6%"
+      },
+      {
+        "label": "LiveCodeBench v6",
+        "value": "52.0%"
+      },
+      {
+        "label": "MMMU Pro",
+        "value": "52.6%"
+      }
+    ],
+    "source": "https://huggingface.co/google/gemma-4-E4B-it"
+  },
+  "occamy-1.0": {
+    "metrics": [
+      {
+        "label": "Claw-Eval (average)",
+        "value": "82.20"
+      },
+      {
+        "label": "Terminal-Bench 2.1",
+        "value": "59.00"
+      },
+      {
+        "label": "BFCL v4",
+        "value": "65.40"
+      },
+      {
+        "label": "IFEval",
+        "value": "91.53"
+      }
+    ],
+    "source": "https://huggingface.co/Accio-Lab/occamy-1.0"
   }
 }

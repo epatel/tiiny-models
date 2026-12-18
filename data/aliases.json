@@ -31,5 +31,6 @@
  "RadixArk/DaisyRose-27B-Turbo": "RadixArk/DaisyRose-27B",
  "Lightricks/LTX-2.5-distilled": "Lightricks/LTX-2.5",
  "Pika-Labs/Pika-H3-Flex-Turbo": "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
- "orcarouter/Qwen4-35B-A3B-Uncensored": null
+ "orcarouter/Qwen4-35B-A3B-Uncensored": null,
+ "Wan-AI/Wan2.2-TI2V-5B-Turbo": "Wan-AI/Wan2.2-TI2V-5B"
 }

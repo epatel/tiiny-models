@@ -186,5 +186,25 @@
    "aud",
    "https://huggingface.co/hexgrad/Kokoro-82M/resolve/main/samples/HEARME.wav"
   ]
+ ],
+ "SoulX-Singer": [
+  [
+   "aud",
+   "https://soul-ailab.github.io/soulx-singer/static/audios/other_abilities/humming1/soulx-singer_melody.mp3"
+  ],
+  [
+   "aud",
+   "https://soul-ailab.github.io/soulx-singer/static/audios/other_abilities/speech/soulx-singer_score.mp3"
+  ]
+ ],
+ "Ming-Image-0.2-Design": [
+  [
+   "img",
+   "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design/resolve/main/assets/model_cards/ming-image-0.2-design-ecommerce.webp"
+  ],
+  [
+   "img",
+   "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design/resolve/main/assets/model_cards/ming-image-0.2-design-web-design.webp"
+  ]
  ]
 }

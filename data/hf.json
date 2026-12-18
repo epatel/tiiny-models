@@ -588,6 +588,47 @@
   }
  },
  {
+  "name": "Unlimited-SVG",
+  "type": "Image-Text-to-Text",
+  "id": "baidu/Unlimited-SVG",
+  "hf_id": "baidu/Unlimited-SVG",
+  "via": null,
+  "pipeline": "image-text-to-text",
+  "card": {
+   "license": "mit",
+   "base_model": null,
+   "language": null
+  }
+ },
+ {
+  "name": "gemma-4-E4B-it",
+  "type": "Image-Text-to-Text",
+  "id": "google/gemma-4-E4B-it",
+  "hf_id": "google/gemma-4-E4B-it",
+  "via": null,
+  "pipeline": "any-to-any",
+  "card": {
+   "license": "apache-2.0",
+   "base_model": [
+    "google/gemma-4-E4B"
+   ],
+   "language": null
+  }
+ },
+ {
+  "name": "occamy-1.0",
+  "type": "Image-Text-to-Text",
+  "id": "Accio-Lab/occamy-1.0",
+  "hf_id": "Accio-Lab/occamy-1.0",
+  "via": null,
+  "pipeline": "image-text-to-text",
+  "card": {
+   "license": "apache-2.0",
+   "base_model": "Qwen/Qwen3.6-35B-A3B",
+   "language": null
+  }
+ },
+ {
   "name": "Hunyuan3D-2.1",
   "type": "Image-to-3D",
   "id": "Tencent/Hunyuan3d-2.1",
@@ -809,6 +850,66 @@
    "language": [
     "zh",
     "en"
+   ]
+  }
+ },
+ {
+  "name": "ACE-Music-V1-Flash",
+  "type": "Music Generation",
+  "id": "ACE-Music/ACE-Music-V1-Flash",
+  "hf_id": "ACE-Music/ACE-Music-V1-Flash",
+  "via": null,
+  "pipeline": "text-to-audio",
+  "card": {
+   "license": "other",
+   "base_model": "Qwen/Qwen3.5-2B-Base",
+   "language": [
+    "en",
+    "zh",
+    "ja",
+    "ko",
+    "es",
+    "pt",
+    "fr",
+    "de",
+    "ru",
+    "it",
+    "th",
+    "vi",
+    "id",
+    "sv",
+    "pl",
+    "ms",
+    "uk",
+    "ro",
+    "tl",
+    "hu",
+    "tr",
+    "da",
+    "cs",
+    "hi",
+    "nl",
+    "sr",
+    "af",
+    "bg",
+    "no",
+    "el"
+   ]
+  }
+ },
+ {
+  "name": "SoulX-Singer",
+  "type": "Music Generation",
+  "id": "Soul-AILab/SoulX-Singer",
+  "hf_id": "Soul-AILab/SoulX-Singer",
+  "via": null,
+  "pipeline": "text-to-speech",
+  "card": {
+   "license": "apache-2.0",
+   "base_model": null,
+   "language": [
+    "en",
+    "zh"
    ]
   }
  },
@@ -1661,6 +1762,19 @@
   "pipeline": null,
   "card": {
    "license": "apache-2.0",
+   "base_model": null,
+   "language": null
+  }
+ },
+ {
+  "name": "Ming-Image-0.2-Design",
+  "type": "Text-to-Image",
+  "id": "inclusionAI/Ming-Image-0.2-Design",
+  "hf_id": "inclusionAI/Ming-Image-0.2-Design",
+  "via": null,
+  "pipeline": "text-to-image",
+  "card": {
+   "license": "mit",
    "base_model": null,
    "language": null
   }
@@ -2660,6 +2774,22 @@
     "Iwannapose/minimax_h3_pdmd_2nfe_comfyui"
    ],
    "language": null
+  }
+ },
+ {
+  "name": "Wan2.2-TI2V-5B-Turbo",
+  "type": "Text-to-Video",
+  "id": "Wan-AI/Wan2.2-TI2V-5B-Turbo",
+  "hf_id": "Wan-AI/Wan2.2-TI2V-5B",
+  "via": "Wan-AI/Wan2.2-TI2V-5B",
+  "pipeline": "text-to-video",
+  "card": {
+   "license": "apache-2.0",
+   "base_model": null,
+   "language": [
+    "en",
+    "zh"
+   ]
   }
  }
 ]
