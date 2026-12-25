@@ -206,5 +206,19 @@
    "img",
    "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design/resolve/main/assets/model_cards/ming-image-0.2-design-web-design.webp"
   ]
+ ],
+ "Ideogram-4.6-dev": [
+  [
+   "img",
+   "https://storage.googleapis.com/ideogram-static/website/images/5f61c4dee6b016e8.webp"
+  ],
+  [
+   "img",
+   "https://storage.googleapis.com/ideogram-static/website/images/c0639ec0d6cc0967.webp"
+  ],
+  [
+   "img",
+   "https://storage.googleapis.com/ideogram-static/website/images/58f86fe99e0a617a.webp"
+  ]
  ]
 }

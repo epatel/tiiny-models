@@ -32,5 +32,6 @@
  "Lightricks/LTX-2.5-distilled": "Lightricks/LTX-2.5",
  "Pika-Labs/Pika-H3-Flex-Turbo": "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
  "orcarouter/Qwen4-35B-A3B-Uncensored": null,
- "Wan-AI/Wan2.2-TI2V-5B-Turbo": "Wan-AI/Wan2.2-TI2V-5B"
+ "Wan-AI/Wan2.2-TI2V-5B-Turbo": "Wan-AI/Wan2.2-TI2V-5B",
+ "Efficient-Large-Model/SANA-Video-2.5": "Efficient-Large-Model/SANA-Video_2.5"
 }

@@ -1,4 +1,4 @@
-# All Tiiny store models, from `tai download` (not on the device) plus `tai models` (on it, including Hugging Face imports) (name|type|model id). Updated: 2026-12-18
+# All Tiiny store models, from `tai download` (not on the device) plus `tai models` (on it, including Hugging Face imports) (name|type|model id). Updated: 2026-12-25
 Fun-ASR-MLT-Nano|ASR|FunAudioLLM/Fun-ASR-MLT-Nano
 Fun-ASR-Nano|ASR|FunAudioLLM/Fun-ASR-Nano
 MOSS-Transcribe-Diarize|ASR|OpenMOSS-Team/MOSS-Transcribe-Diarize
@@ -32,11 +32,11 @@ Inkling-2-Mini|Image-Text-to-Text|thinkingmachines/Inkling-2-Mini
 Unlimited-SVG|Image-Text-to-Text|baidu/Unlimited-SVG
 gemma-4-E4B-it|Image-Text-to-Text|google/gemma-4-E4B-it
 occamy-1.0|Image-Text-to-Text|Accio-Lab/occamy-1.0
+ThinkingCap-Qwen4-35B-A3B|Image-Text-to-Text|bottlecapai/ThinkingCap-Qwen4-35B-A3B
 Hunyuan3D-2.1|Image-to-3D|Tencent/Hunyuan3d-2.1
 TRELLIS.2-4B|Image-to-3D|microsoft/TRELLIS.2-4B
 Pixal3D|Image-to-3D|TencentARC/Pixal3D
 idol|Image-to-3D|speridlabs/idol
-GLM-OCR|Image-to-Text|zai-org/GLM-OCR
 MiniCPM-OCR-1.0|Image-to-Text|openbmb/MiniCPM-OCR-1.0
 PP-OCRv6-Medium|Image-to-Text|PaddlePaddle/PP-OCRv6-Medium
 PP-OCRv6-Small|Image-to-Text|PaddlePaddle/PP-OCRv6-Small
@@ -105,6 +105,7 @@ Z-Image-Turbo-CharacterDesignSheet|Text-to-Image|YeiYeiArt/Z-Image-Turbo-Charact
 Z-Image-Turbo-Children-Drawing|Text-to-Image|Tongyi-MAI/Z-Image-Turbo-Children-Drawing
 Z-Image-Turbo-Creating-Realistic|Text-to-Image|TaoBaiBai2025/Z-Image-Turbo-Creating-Realistic
 Ming-Image-0.2-Design|Text-to-Image|inclusionAI/Ming-Image-0.2-Design
+Ideogram-4.6-dev|Text-to-Image|ideogram-ai/Ideogram-4.6-dev
 Fun-CosyVoice3-0.5B-2512|Text-to-Speech|FunAudioLLM/Fun-CosyVoice3-0.5B-2512
 Kokoro-82M|Text-to-Speech|hexgrad/Kokoro-82M
 MOSS-TTS-Local-Transformer-v1.5|Text-to-Speech|OpenMOSS-Team/MOSS-TTS-Local-Transformer-v1.5
@@ -121,3 +122,4 @@ MiniMax-H3-Turbo|Text-to-Video|lightx2v/MiniMax-H3-Turbo
 LTX-2.5-distilled|Text-to-Video|Lightricks/LTX-2.5-distilled
 Pika-H3-Flex-Turbo|Text-to-Video|Pika-Labs/Pika-H3-Flex-Turbo
 Wan2.2-TI2V-5B-Turbo|Text-to-Video|Wan-AI/Wan2.2-TI2V-5B-Turbo
+SANA-Video-2.5|Text-to-Video|Efficient-Large-Model/SANA-Video-2.5

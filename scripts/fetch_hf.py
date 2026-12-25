@@ -46,7 +46,7 @@ def suggest(name, sid):
 def main(only):
     aliases = load("aliases.json")
     rows = [r for r in store() if not only or r[0] in only]
-    with ThreadPoolExecutor(8) as ex:
+    with ThreadPoolExecutor(4) as ex:
         found = list(ex.map(lambda r: lookup(r, aliases), rows))
     old = {d["name"]: d for d in load("hf.json")} if only else {}
     old.update({d["name"]: d for d in found})

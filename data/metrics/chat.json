@@ -1010,5 +1010,45 @@
       }
     ],
     "source": "https://huggingface.co/Accio-Lab/occamy-1.0"
+  },
+  "ThinkingCap-Qwen4-35B-A3B": {
+    "metrics": [
+      {
+        "label": "GPQA Diamond",
+        "value": "84.22",
+        "note": "±1.59"
+      },
+      {
+        "label": "SWE-bench Pro",
+        "value": "84.31",
+        "note": "±14.61"
+      },
+      {
+        "label": "Terminal-Bench 2.1",
+        "value": "84.55",
+        "note": "±1.71"
+      },
+      {
+        "label": "τ²-Bench",
+        "value": "82.40",
+        "note": "±0.94"
+      },
+      {
+        "label": "DeepSWE",
+        "value": "52.21",
+        "note": "±3.64"
+      },
+      {
+        "label": "RealWorldQA",
+        "value": "82.14",
+        "note": "±0.53"
+      },
+      {
+        "label": "ERQA",
+        "value": "67.05",
+        "note": "±0.78"
+      }
+    ],
+    "source": "https://huggingface.co/bottlecapai/ThinkingCap-Qwen4-35B-A3B"
   }
 }

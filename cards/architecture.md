@@ -20,5 +20,6 @@ flowchart LR
 - **Aliases:** Tiiny's `-Turbo` builds and renamed models have no Hugging Face page under the store id; `aliases.json` maps them to the original repo, and `null` records "known to have no page". `hf.json` then has `via` set, and the card link reads "Original on Hugging Face".
 - **Metrics files** are split by model kind only for editing convenience (`chat`, `generators`, `retrieval`, `speech_ocr`); `build.py` merges them all into one dict, so a name must appear in only one file.
 - **Network:** only `fetch_hf.py` (Hugging Face API and raw READMEs) and `media.sh` (sample URLs) touch the network. `build.py` is offline and deterministic.
+- **Fetch failures:** `get()` in `common.py` retries stalls and server errors, then raises, and raises at once on 429, so `make fetch` stops without writing `hf.json` rather than recording existing repos as missing. Hugging Face allows 500 API calls per 5 minutes and a full fetch makes well over 100, so wait a few minutes after several runs in a row.
 - **`.cache/`** (gitignored) holds model cards and raw sample downloads; it can be deleted and refilled with `make fetch` / `make media FORCE=1`.
 - **Deploy:** there is no CI build. GitHub Pages serves `index.html` and `media/` straight from `main`, so the built files must be committed with the data change.

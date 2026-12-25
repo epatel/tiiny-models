@@ -429,5 +429,30 @@
  "Wan2.2-TI2V-5B-Turbo": {
   "metrics": [],
   "source": "https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B"
+ },
+ "Ideogram-4.6-dev": {
+  "metrics": [],
+  "source": "https://github.com/ideogram-oss/ideogram4.6",
+  "note": "The README's only score (Rapidata Multi-step Image Edit, 1,818) is for Ideogram 4.6 in its Precise Edit mode at High Quality, not for the dev weights."
+ },
+ "SANA-Video-2.5": {
+  "metrics": [
+   {
+    "label": "VBench",
+    "value": "85.39",
+    "note": "8 steps"
+   },
+   {
+    "label": "HPSv3",
+    "value": "10.18",
+    "note": "8 steps"
+   },
+   {
+    "label": "VideoReward",
+    "value": "2.03",
+    "note": "8 steps"
+   }
+  ],
+  "source": "https://huggingface.co/Efficient-Large-Model/SANA-Video_2.5"
  }
 }

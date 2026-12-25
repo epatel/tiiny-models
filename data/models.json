@@ -484,5 +484,22 @@
  },
  "Wan2.2-TI2V-5B-Turbo": {
   "desc": "Tiiny's Turbo build of Wan2.2-TI2V-5B: Wan's 5B text-and-image-to-video model, 720p at 24 fps through a high-compression VAE."
+ },
+ "ThinkingCap-Qwen4-35B-A3B": {
+  "desc": "BottleCap AI's finetune of Qwen4-35B-A3B (35B, 3B active) that thinks in fewer words: 29% fewer output tokens on average, at close to the base model's accuracy (76.7% against 77.9%)."
+ },
+ "Ideogram-4.6-dev": {
+  "desc": "Ideogram's 9.3B open-weights model for precise image editing: describe one change and it keeps the rest, with one or more reference images. Without a reference image it generates from text.",
+  "note": "Gated on Hugging Face (request access there); description and samples from Ideogram's GitHub README and model page.",
+  "link": "https://ideogram.ai/models/4.6-dev",
+  "captions": [
+   "Editing: the original studio portrait",
+   "The same portrait after a series of edits, up to “Add red sunglasses against yellow”",
+   "“Design a vintage ‘Lunar Express’ poster for a train to the moon”"
+  ],
+  "usage": "tai image -m Ideogram-4.6-dev -i photo.jpg \"make the jacket red\" -o edited.png --open"
+ },
+ "SANA-Video-2.5": {
+  "desc": "NVIDIA's 16B audio-video model: 5 to 15 second 768p clips with synchronized speech, sound effects and music from a text prompt, with multi-shot scenes and dialogue in English and Chinese."
  }
 }

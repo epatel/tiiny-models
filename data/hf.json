@@ -266,7 +266,7 @@
   "name": "BigBang-v1-Turbo",
   "type": "Image-Text-to-Text",
   "id": "endless-frontier/BigBang-v1-Turbo",
-  "hf_id": "endless-frontier/BigBang-v1",
+  "hf_id": "endless-frontic/BigBang-v1",
   "via": "endless-frontier/BigBang-v1",
   "pipeline": "image-text-to-text",
   "card": {
@@ -622,6 +622,19 @@
   }
  },
  {
+  "name": "ThinkingCap-Qwen4-35B-A3B",
+  "type": "Image-Text-to-Text",
+  "id": "bottlecapai/ThinkingCap-Qwen4-35B-A3B",
+  "hf_id": "bottlecapai/ThinkingCap-Qwen4-35B-A3B",
+  "via": null,
+  "pipeline": "image-text-to-text",
+  "card": {
+   "license": "apache-2.0",
+   "base_model": "Qwen/Qwen4-35B-A3B",
+   "language": null
+  }
+ },
+ {
   "name": "Hunyuan3D-2.1",
   "type": "Image-to-3D",
   "id": "Tencent/Hunyuan3d-2.1",
@@ -676,28 +689,6 @@
    "license": "apache-2.0",
    "base_model": null,
    "language": null
-  }
- },
- {
-  "name": "GLM-OCR",
-  "type": "Image-to-Text",
-  "id": "zai-org/GLM-OCR",
-  "hf_id": "zai-org/GLM-OCR",
-  "via": null,
-  "pipeline": "image-to-text",
-  "card": {
-   "license": "mit",
-   "base_model": null,
-   "language": [
-    "zh",
-    "en",
-    "fr",
-    "es",
-    "ru",
-    "de",
-    "ja",
-    "ko"
-   ]
   }
  },
  {
@@ -1773,6 +1764,19 @@
   }
  },
  {
+  "name": "Ideogram-4.6-dev",
+  "type": "Text-to-Image",
+  "id": "ideogram-ai/Ideogram-4.6-dev",
+  "hf_id": "ideogram-ai/Ideogram-4.6-dev",
+  "via": null,
+  "pipeline": "image-to-image",
+  "card": {
+   "license": "other",
+   "base_model": null,
+   "language": null
+  }
+ },
+ {
   "name": "Fun-CosyVoice3-0.5B-2512",
   "type": "Text-to-Speech",
   "id": "FunAudioLLM/Fun-CosyVoice3-0.5B-2512",
@@ -2775,6 +2779,22 @@
   "id": "Wan-AI/Wan2.2-TI2V-5B-Turbo",
   "hf_id": "Wan-AI/Wan2.2-TI2V-5B",
   "via": "Wan-AI/Wan2.2-TI2V-5B",
+  "pipeline": "text-to-video",
+  "card": {
+   "license": "apache-2.0",
+   "base_model": null,
+   "language": [
+    "en",
+    "zh"
+   ]
+  }
+ },
+ {
+  "name": "SANA-Video-2.5",
+  "type": "Text-to-Video",
+  "id": "Efficient-Large-Model/SANA-Video-2.5",
+  "hf_id": "Efficient-Large-Model/SANA-Video_2.5",
+  "via": "Efficient-Large-Model/SANA-Video_2.5",
   "pipeline": "text-to-video",
   "card": {
    "license": "apache-2.0",

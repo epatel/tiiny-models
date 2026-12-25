@@ -1,6 +1,9 @@
 """Shared paths and helpers (standard library only)."""
+import http.client
 import json
 import re
+import time
+import urllib.error
 import urllib.request
 from pathlib import Path
 
@@ -36,11 +39,22 @@ def slug(name):
     return re.sub(r"[^a-z0-9]+", "-", name.lower()).strip("-")
 
 
-def get(url):
-    """(status, text) for a URL; never raises on HTTP errors."""
+def get(url, tries=4):
+    """(status, text) for a URL; "not there" answers (401, 403, 404) come back as a status.
+
+    Stalled connections and server errors are retried, then raised; a rate limit (429) is raised at once,
+    so a failed lookup is never mistaken for a missing page."""
     req = urllib.request.Request(url, headers=UA)
-    try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            return r.status, r.read().decode("utf-8", "replace")
-    except urllib.error.HTTPError as e:
-        return e.code, ""
+    for left in reversed(range(tries)):
+        try:
+            with urllib.request.urlopen(req, timeout=10) as r:
+                return r.status, r.read().decode("utf-8", "replace")
+        except urllib.error.HTTPError as e:
+            if e.code == 429 or (e.code >= 500 and not left):
+                raise
+            if e.code < 500:
+                return e.code, ""
+        except (OSError, http.client.IncompleteRead):
+            if not left:
+                raise
+        time.sleep(2)
