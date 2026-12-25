@@ -1,0 +1,12 @@
+[
+ {"date": "2026-12-25", "added": ["ThinkingCap-Qwen4-35B-A3B", "Ideogram-4.6-dev", "SANA-Video-2.5"], "removed": ["GLM-OCR"]},
+ {"date": "2026-12-18", "added": ["Unlimited-SVG", "gemma-4-E4B-it", "occamy-1.0", "ACE-Music-V1-Flash", "SoulX-Singer", "Ming-Image-0.2-Design", "Wan2.2-TI2V-5B-Turbo"]},
+ {"date": "2026-12-11", "added": ["Qwen4-35B-A3B", "Qwen4-35B-A3B-Uncensored", "Inkling-2-Mini", "LTX-2.5-distilled", "Pika-H3-Flex-Turbo"]},
+ {"date": "2026-12-10", "added": ["flux-3-image-klein"]},
+ {"date": "2026-12-08"},
+ {"date": "2026-12-05"},
+ {"date": "2026-12-04", "added": ["DaisyRose-27B-Turbo", "Pixal3D", "idol"]},
+ {"date": "2026-11-29", "added": ["KAT-Coder-V2.5-Dev"], "note": "Imported from Hugging Face, not from the store."},
+ {"date": "2026-11-28", "added": ["Arete-27B-Turbo", "clef", "clef-flash", "flint", "gemma-4-26B-A4B-it-Turbo", "gpt-oss-120b", "HiDream-O1-Image-Dev", "Kokoro-82M", "MiniMax-H3-Turbo", "MOSS-Image-Base", "Nemotron-3-Nano-30B-A3B", "OmniVoice", "Qwen-Image-2.1-Uncensored", "Qwen3-ASR-1.7B", "Qwen3-Coder-Next", "Qwen3-Embedding-0.6B", "Qwen3-VoiceClone-1.7B", "Qwen3.6-35B-A3B", "Qwen3.6-35B-A3B-Turbo", "Qwen3.8-27B", "Qwen3.8-27B-heretic-ara-Turbo", "TRELLIS.2-4B", "VibeVoice-1.5B", "VoxCPM2", "Z-Image-Turbo"], "note": "The list now covers the whole store, including models already on the device. New SWE-bench and knowledge comparison tables."},
+ {"date": "2026-11-21", "note": "First version of the catalog, with 80 models."}
+]

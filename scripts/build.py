@@ -197,6 +197,26 @@ def compare_html(rows, sid, head, blurb, spec):
     return html_, len(names)
 
 
+def updates_html(rows):
+    """The update log (data/updates.json, newest first); names still in the store link to their card."""
+    log, names = load("updates.json"), {r[0] for r in rows}
+    if not log or log[0]["date"] != store_date():
+        print(f"warning: newest entry in data/updates.json is not the store date {store_date()}")
+    out = []
+    for u in log:
+        lines = []
+        for key, head in (("added", "Added"), ("removed", "Removed")):
+            if u.get(key):
+                items = "".join(f'<li><a href="#{slug(n)}">{esc(n)}</a></li>' if n in names else f"<li>{esc(n)}</li>"
+                                for n in u[key])
+                lines.append(f'<h4>{head} <span>{len(u[key])}</span></h4><ul class="{key}">{items}</ul>')
+        if u.get("note"):
+            lines.append(f'<p>{esc(u["note"])}</p>')
+        out.append(f'<li><h3><time datetime="{esc(u["date"])}">{esc(u["date"])}</time></h3>'
+                   f'{"".join(lines) or "<p>Store checked, no changes.</p>"}</li>')
+    return "".join(out)
+
+
 def main():
     rows = store()
     missing = [r[0] for r in rows if r[0] not in MODELS]
@@ -227,7 +247,8 @@ def main():
     n_metrics = sum(1 for r in rows if metrics_html(r[0]))
     page = (ROOT / "scripts" / "template.html").read_text()
     for key, value in {"NAV": "".join(nav), "SECTIONS": "\n".join(sections), "COUNT": len(rows),
-                       "NMEDIA": n_media, "NMETRICS": n_metrics, "DATE": store_date()}.items():
+                       "NMEDIA": n_media, "NMETRICS": n_metrics, "DATE": store_date(),
+                       "UPDATES": updates_html(rows)}.items():
         page = page.replace("{{" + key + "}}", str(value))
     (ROOT / "index.html").write_text(page)
     print(f"index.html: {len(rows)} models, {n_metrics} with benchmarks, {n_media} with samples")

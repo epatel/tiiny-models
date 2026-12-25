@@ -35,6 +35,26 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .top h1 { font: 700 clamp(2rem, 5vw, 3.2rem)/1.05 var(--display); margin: 0; letter-spacing: -0.02em; text-wrap: balance }
 .top p { margin: 0; color: var(--muted); max-width: 68ch }
 .top p strong { color: var(--ink); font-weight: 500 }
+.toprow { display: flex; justify-content: space-between; align-items: start; gap: 8px 16px; flex-wrap: wrap }
+.logbtn { font: 13px var(--body); color: var(--ink); background: var(--chip); border: 0; border-radius: 999px; padding: 6px 14px; cursor: pointer; white-space: nowrap }
+.logbtn span { color: var(--muted); font-variant-numeric: tabular-nums; margin-left: 4px }
+.logbtn:hover, .logbtn:focus-visible { background: var(--accent-soft); color: var(--accent) }
+.log { width: min(620px, calc(100vw - 32px)); max-height: min(80vh, 760px); padding: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); overscroll-behavior: contain }
+.log::backdrop { background: rgb(0 0 0 / .5) }
+.loghead { position: sticky; top: 0; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 20px; background: var(--surface); border-bottom: 1px solid var(--line) }
+.loghead h2 { font: 700 1.3rem/1.1 var(--display); margin: 0 }
+.log ol, .log ul { list-style: none; margin: 0; padding: 0 }
+.log ol { padding: 0 20px }
+.log ol > li { padding-block: 14px; border-bottom: 1px solid var(--line) }
+.log ol > li:last-child { border-bottom: 0 }
+.log h3 { font: 500 14px var(--mono); margin: 0 0 6px }
+.log h4 { font: 500 12px var(--body); color: var(--muted); margin: 8px 0 4px }
+.log p { margin: 6px 0 0; font-size: 14px; color: var(--muted) }
+.log ul { display: flex; flex-wrap: wrap; gap: 4px 6px }
+.log ul li { font: 12px/1.5 var(--mono); background: var(--chip); border-radius: 4px; padding: 1px 7px; overflow-wrap: anywhere; min-width: 0 }
+.log ul a { color: var(--accent); text-decoration: none }
+.log ul a:hover { text-decoration: underline }
+.log .removed li { color: var(--muted); text-decoration: line-through }
 .bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
 .bar .wrap { display: flex; gap: 12px; align-items: center; padding-block: 10px; flex-wrap: wrap }
 .bar nav { display: flex; gap: 6px; flex-wrap: wrap; flex: 1 1 520px; min-width: 0 }
@@ -84,7 +104,7 @@ section { padding-block: 28px 8px; scroll-margin-top: 64px }
 .copy { font: 12px var(--mono); background: var(--chip); color: var(--ink); border: 0; border-radius: 6px; padding: 4px 8px; cursor: pointer; max-width: 100%; overflow-wrap: anywhere; text-align: left }
 .copy:hover, .copy:focus-visible { background: var(--accent-soft); color: var(--accent); outline: none }
 .copy.done::after { content: "  copied"; color: var(--accent) }
-.tablewrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 10px }
+.tablewrap { position: relative; overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 10px }
 .cmp { border-collapse: collapse; width: 100%; font-size: 14px }
 .cmp th, .cmp td { padding: 8px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line) }
 .cmp tbody tr:last-child > * { border-bottom: 0 }
@@ -113,7 +133,7 @@ section { padding-block: 28px 8px; scroll-margin-top: 64px }
 <body>
 
 <div class="wrap top">
-  <h1>Tiiny Model Store</h1>
+  <div class="toprow"><h1>Tiiny Model Store</h1><button class="logbtn" id="logbtn" type="button" aria-haspopup="dialog">Updates <span>2026-12-25</span></button></div>
   <p><strong>124 models</strong> in the Tiiny store, grouped by what they do. Descriptions, benchmark numbers and samples come from each model's Hugging Face card or its maker's pages; 88 show benchmark numbers and 25 have sample images or audio. Each card has its <code>tai download</code> command and, where <code>tai</code> can run the model, an example command to try it. Click a command to copy it.</p>
 </div>
 <div class="bar"><div class="wrap">
@@ -1422,6 +1442,10 @@ section { padding-block: 28px 8px; scroll-margin-top: 64px }
 <p class="empty" id="none" hidden>No model matches that filter.</p>
 <p class="foot">Store list from <code>tai download</code> and <code>tai models</code>, 2026-12-25. “Turbo” entries are Tiiny's faster builds of the model linked as the original. Samples are the model makers' own, from their cards, shortened. Source and update notes: <a href="https://github.com/epatel/tiiny-models">github.com/epatel/tiiny-models</a>.</p>
 </main>
+<dialog class="log" id="log" aria-labelledby="logtitle">
+  <div class="loghead"><h2 id="logtitle">Update history</h2><form method="dialog"><button class="logbtn">Close</button></form></div>
+  <ol><li><h3><time datetime="2026-12-25">2026-12-25</time></h3><h4>Added <span>3</span></h4><ul class="added"><li><a href="#thinkingcap-qwen4-35b-a3b">ThinkingCap-Qwen4-35B-A3B</a></li><li><a href="#ideogram-4-6-dev">Ideogram-4.6-dev</a></li><li><a href="#sana-video-2-5">SANA-Video-2.5</a></li></ul><h4>Removed <span>1</span></h4><ul class="removed"><li>GLM-OCR</li></ul></li><li><h3><time datetime="2026-12-18">2026-12-18</time></h3><h4>Added <span>7</span></h4><ul class="added"><li><a href="#unlimited-svg">Unlimited-SVG</a></li><li><a href="#gemma-4-e4b-it">gemma-4-E4B-it</a></li><li><a href="#occamy-1-0">occamy-1.0</a></li><li><a href="#ace-music-v1-flash">ACE-Music-V1-Flash</a></li><li><a href="#soulx-singer">SoulX-Singer</a></li><li><a href="#ming-image-0-2-design">Ming-Image-0.2-Design</a></li><li><a href="#wan2-2-ti2v-5b-turbo">Wan2.2-TI2V-5B-Turbo</a></li></ul></li><li><h3><time datetime="2026-12-11">2026-12-11</time></h3><h4>Added <span>5</span></h4><ul class="added"><li><a href="#qwen4-35b-a3b">Qwen4-35B-A3B</a></li><li><a href="#qwen4-35b-a3b-uncensored">Qwen4-35B-A3B-Uncensored</a></li><li><a href="#inkling-2-mini">Inkling-2-Mini</a></li><li><a href="#ltx-2-5-distilled">LTX-2.5-distilled</a></li><li><a href="#pika-h3-flex-turbo">Pika-H3-Flex-Turbo</a></li></ul></li><li><h3><time datetime="2026-12-10">2026-12-10</time></h3><h4>Added <span>1</span></h4><ul class="added"><li><a href="#flux-3-image-klein">flux-3-image-klein</a></li></ul></li><li><h3><time datetime="2026-12-08">2026-12-08</time></h3><p>Store checked, no changes.</p></li><li><h3><time datetime="2026-12-05">2026-12-05</time></h3><p>Store checked, no changes.</p></li><li><h3><time datetime="2026-12-04">2026-12-04</time></h3><h4>Added <span>3</span></h4><ul class="added"><li><a href="#daisyrose-27b-turbo">DaisyRose-27B-Turbo</a></li><li><a href="#pixal3d">Pixal3D</a></li><li><a href="#idol">idol</a></li></ul></li><li><h3><time datetime="2026-11-29">2026-11-29</time></h3><h4>Added <span>1</span></h4><ul class="added"><li><a href="#kat-coder-v2-5-dev">KAT-Coder-V2.5-Dev</a></li></ul><p>Imported from Hugging Face, not from the store.</p></li><li><h3><time datetime="2026-11-28">2026-11-28</time></h3><h4>Added <span>25</span></h4><ul class="added"><li><a href="#arete-27b-turbo">Arete-27B-Turbo</a></li><li><a href="#clef">clef</a></li><li><a href="#clef-flash">clef-flash</a></li><li><a href="#flint">flint</a></li><li><a href="#gemma-4-26b-a4b-it-turbo">gemma-4-26B-A4B-it-Turbo</a></li><li><a href="#gpt-oss-120b">gpt-oss-120b</a></li><li><a href="#hidream-o1-image-dev">HiDream-O1-Image-Dev</a></li><li><a href="#kokoro-82m">Kokoro-82M</a></li><li><a href="#minimax-h3-turbo">MiniMax-H3-Turbo</a></li><li><a href="#moss-image-base">MOSS-Image-Base</a></li><li><a href="#nemotron-3-nano-30b-a3b">Nemotron-3-Nano-30B-A3B</a></li><li><a href="#omnivoice">OmniVoice</a></li><li><a href="#qwen-image-2-1-uncensored">Qwen-Image-2.1-Uncensored</a></li><li><a href="#qwen3-asr-1-7b">Qwen3-ASR-1.7B</a></li><li><a href="#qwen3-coder-next">Qwen3-Coder-Next</a></li><li><a href="#qwen3-embedding-0-6b">Qwen3-Embedding-0.6B</a></li><li><a href="#qwen3-voiceclone-1-7b">Qwen3-VoiceClone-1.7B</a></li><li><a href="#qwen3-6-35b-a3b">Qwen3.6-35B-A3B</a></li><li><a href="#qwen3-6-35b-a3b-turbo">Qwen3.6-35B-A3B-Turbo</a></li><li><a href="#qwen3-8-27b">Qwen3.8-27B</a></li><li><a href="#qwen3-8-27b-heretic-ara-turbo">Qwen3.8-27B-heretic-ara-Turbo</a></li><li><a href="#trellis-2-4b">TRELLIS.2-4B</a></li><li><a href="#vibevoice-1-5b">VibeVoice-1.5B</a></li><li><a href="#voxcpm2">VoxCPM2</a></li><li><a href="#z-image-turbo">Z-Image-Turbo</a></li></ul><p>The list now covers the whole store, including models already on the device. New SWE-bench and knowledge comparison tables.</p></li><li><h3><time datetime="2026-11-21">2026-11-21</time></h3><p>First version of the catalog, with 80 models.</p></li></ol>
+</dialog>
 <script>
 const q = document.getElementById("q"), none = document.getElementById("none");
 q.addEventListener("input", () => {
@@ -1432,6 +1456,14 @@ q.addEventListener("input", () => {
     s.hidden = n === 0; shown += n;
   });
   none.hidden = shown > 0;
+});
+const log = document.getElementById("log");
+document.getElementById("logbtn").addEventListener("click", () => { log.showModal(); log.scrollTop = 0; });
+log.addEventListener("click", e => {
+  if (e.target === log) return log.close();  // the backdrop
+  if (!e.target.closest("a")) return;
+  log.close();
+  if (q.value) { q.value = ""; q.dispatchEvent(new Event("input")); }  // the linked card may be filtered out
 });
 document.addEventListener("click", e => {
   const b = e.target.closest(".copy"); if (!b) return;

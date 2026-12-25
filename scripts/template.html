@@ -35,6 +35,26 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
 .top h1 { font: 700 clamp(2rem, 5vw, 3.2rem)/1.05 var(--display); margin: 0; letter-spacing: -0.02em; text-wrap: balance }
 .top p { margin: 0; color: var(--muted); max-width: 68ch }
 .top p strong { color: var(--ink); font-weight: 500 }
+.toprow { display: flex; justify-content: space-between; align-items: start; gap: 8px 16px; flex-wrap: wrap }
+.logbtn { font: 13px var(--body); color: var(--ink); background: var(--chip); border: 0; border-radius: 999px; padding: 6px 14px; cursor: pointer; white-space: nowrap }
+.logbtn span { color: var(--muted); font-variant-numeric: tabular-nums; margin-left: 4px }
+.logbtn:hover, .logbtn:focus-visible { background: var(--accent-soft); color: var(--accent) }
+.log { width: min(620px, calc(100vw - 32px)); max-height: min(80vh, 760px); padding: 0; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--ink); overscroll-behavior: contain }
+.log::backdrop { background: rgb(0 0 0 / .5) }
+.loghead { position: sticky; top: 0; display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 14px 20px; background: var(--surface); border-bottom: 1px solid var(--line) }
+.loghead h2 { font: 700 1.3rem/1.1 var(--display); margin: 0 }
+.log ol, .log ul { list-style: none; margin: 0; padding: 0 }
+.log ol { padding: 0 20px }
+.log ol > li { padding-block: 14px; border-bottom: 1px solid var(--line) }
+.log ol > li:last-child { border-bottom: 0 }
+.log h3 { font: 500 14px var(--mono); margin: 0 0 6px }
+.log h4 { font: 500 12px var(--body); color: var(--muted); margin: 8px 0 4px }
+.log p { margin: 6px 0 0; font-size: 14px; color: var(--muted) }
+.log ul { display: flex; flex-wrap: wrap; gap: 4px 6px }
+.log ul li { font: 12px/1.5 var(--mono); background: var(--chip); border-radius: 4px; padding: 1px 7px; overflow-wrap: anywhere; min-width: 0 }
+.log ul a { color: var(--accent); text-decoration: none }
+.log ul a:hover { text-decoration: underline }
+.log .removed li { color: var(--muted); text-decoration: line-through }
 .bar { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 5; background: var(--bg); border-bottom: 1px solid var(--line); }
 .bar .wrap { display: flex; gap: 12px; align-items: center; padding-block: 10px; flex-wrap: wrap }
 .bar nav { display: flex; gap: 6px; flex-wrap: wrap; flex: 1 1 520px; min-width: 0 }
@@ -84,7 +104,7 @@ section { padding-block: 28px 8px; scroll-margin-top: 64px }
 .copy { font: 12px var(--mono); background: var(--chip); color: var(--ink); border: 0; border-radius: 6px; padding: 4px 8px; cursor: pointer; max-width: 100%; overflow-wrap: anywhere; text-align: left }
 .copy:hover, .copy:focus-visible { background: var(--accent-soft); color: var(--accent); outline: none }
 .copy.done::after { content: "  copied"; color: var(--accent) }
-.tablewrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 10px }
+.tablewrap { position: relative; overflow-x: auto; background: var(--surface); border: 1px solid var(--line); border-radius: 10px }
 .cmp { border-collapse: collapse; width: 100%; font-size: 14px }
 .cmp th, .cmp td { padding: 8px 12px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line) }
 .cmp tbody tr:last-child > * { border-bottom: 0 }
@@ -113,7 +133,7 @@ section { padding-block: 28px 8px; scroll-margin-top: 64px }
 <body>
 
 <div class="wrap top">
-  <h1>Tiiny Model Store</h1>
+  <div class="toprow"><h1>Tiiny Model Store</h1><button class="logbtn" id="logbtn" type="button" aria-haspopup="dialog">Updates <span>{{DATE}}</span></button></div>
   <p><strong>{{COUNT}} models</strong> in the Tiiny store, grouped by what they do. Descriptions, benchmark numbers and samples come from each model's Hugging Face card or its maker's pages; {{NMETRICS}} show benchmark numbers and {{NMEDIA}} have sample images or audio. Each card has its <code>tai download</code> command and, where <code>tai</code> can run the model, an example command to try it. Click a command to copy it.</p>
 </div>
 <div class="bar"><div class="wrap">
@@ -125,6 +145,10 @@ section { padding-block: 28px 8px; scroll-margin-top: 64px }
 <p class="empty" id="none" hidden>No model matches that filter.</p>
 <p class="foot">Store list from <code>tai download</code> and <code>tai models</code>, {{DATE}}. “Turbo” entries are Tiiny's faster builds of the model linked as the original. Samples are the model makers' own, from their cards, shortened. Source and update notes: <a href="https://github.com/epatel/tiiny-models">github.com/epatel/tiiny-models</a>.</p>
 </main>
+<dialog class="log" id="log" aria-labelledby="logtitle">
+  <div class="loghead"><h2 id="logtitle">Update history</h2><form method="dialog"><button class="logbtn">Close</button></form></div>
+  <ol>{{UPDATES}}</ol>
+</dialog>
 <script>
 const q = document.getElementById("q"), none = document.getElementById("none");
 q.addEventListener("input", () => {
@@ -135,6 +159,14 @@ q.addEventListener("input", () => {
     s.hidden = n === 0; shown += n;
   });
   none.hidden = shown > 0;
+});
+const log = document.getElementById("log");
+document.getElementById("logbtn").addEventListener("click", () => { log.showModal(); log.scrollTop = 0; });
+log.addEventListener("click", e => {
+  if (e.target === log) return log.close();  // the backdrop
+  if (!e.target.closest("a")) return;
+  log.close();
+  if (q.value) { q.value = ""; q.dispatchEvent(new Event("input")); }  // the linked card may be filtered out
 });
 document.addEventListener("click", e => {
   const b = e.target.closest(".copy"); if (!b) return;
