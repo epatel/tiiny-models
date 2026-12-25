@@ -17,7 +17,7 @@ Everything comes from public sources: each model's Hugging Face card, the maker'
 | `data/models.json` | Hand-written: `desc` (1–2 sentences), plus optional `note` (caveats about the source), `link` (demo page), `captions` (one per sample) `usage` (an example `tai` command, when the default one for the model's type in `scripts/build.py` doesn't fit, e.g. image-editing LoRAs; `null` shows no example) and `imported: true` (a model put on the device with `tai import` from Hugging Face rather than from the store). |
 | `data/media.json` | Chosen samples: `name: [["img"\|"aud", url], ...]`. |
 | `data/metrics/*.json` | Benchmarks: `name: {"metrics": [{"label", "value", "note"?}], "source": url}`, split by model kind. |
-| `data/updates.json` | The update log behind the page's Updates button, newest first: `date`, plus optional `added` and `removed` (lists of names) and `note`. An entry with only a date shows "Store checked, no changes". |
+| `data/updates.json` | The update log behind the page's Updates button, newest first: `date`, plus optional `added` and `removed` (lists of names) and `note`. An entry with only a date records a check that found nothing; the page leaves it out. |
 | `scripts/` | `fetch_hf.py`, `card_digest.py`, `media.sh`, `build.py`, `template.html`. |
 | `cards/`, `.claude/` | Notes for coding agents, indexed from `CLAUDE.md`, and a project skill plus the agent-setup record (from https://ai.memention.net/setup). |
 

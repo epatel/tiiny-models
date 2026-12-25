@@ -198,10 +198,13 @@ def compare_html(rows, sid, head, blurb, spec):
 
 
 def updates_html(rows):
-    """The update log (data/updates.json, newest first); names still in the store link to their card."""
+    """(html, newest date shown) of the update log (data/updates.json, newest first).
+
+    Names still in the store link to their card; entries with only a date (nothing changed) are left out."""
     log, names = load("updates.json"), {r[0] for r in rows}
     if not log or log[0]["date"] != store_date():
         print(f"warning: newest entry in data/updates.json is not the store date {store_date()}")
+    log = [u for u in log if u.get("added") or u.get("removed") or u.get("note")]
     out = []
     for u in log:
         lines = []
@@ -213,8 +216,8 @@ def updates_html(rows):
         if u.get("note"):
             lines.append(f'<p>{esc(u["note"])}</p>')
         out.append(f'<li><h3><time datetime="{esc(u["date"])}">{esc(u["date"])}</time></h3>'
-                   f'{"".join(lines) or "<p>Store checked, no changes.</p>"}</li>')
-    return "".join(out)
+                   f'{"".join(lines)}</li>')
+    return "".join(out), log[0]["date"] if log else ""
 
 
 def main():
@@ -245,10 +248,11 @@ def main():
             print(f"warning: {r[0]} has type {r[1]!r}, which has no group in GROUPS")
     n_media = sum(1 for r in rows if media_html(r[0]))
     n_metrics = sum(1 for r in rows if metrics_html(r[0]))
+    updates, updated = updates_html(rows)
     page = (ROOT / "scripts" / "template.html").read_text()
     for key, value in {"NAV": "".join(nav), "SECTIONS": "\n".join(sections), "COUNT": len(rows),
                        "NMEDIA": n_media, "NMETRICS": n_metrics, "DATE": store_date(),
-                       "UPDATES": updates_html(rows)}.items():
+                       "UPDATES": updates, "UPDATED": updated}.items():
         page = page.replace("{{" + key + "}}", str(value))
     (ROOT / "index.html").write_text(page)
     print(f"index.html: {len(rows)} models, {n_metrics} with benchmarks, {n_media} with samples")
